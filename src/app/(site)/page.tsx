@@ -41,10 +41,8 @@ export default function Home() {
 function FirstHero() {
   return (
     <section className='flex flex-col items-center justify-center gap-6 pt-6 sm:pt-10 pb-6 px-4 w-full max-w-4xl text-center'>
-      <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold border-2 border-primary-foreground rounded-xs py-3 px-4 leading-tight'>
-        Put AI inside the software your team already uses.
-        <br />
-        Start with a free AI audit.
+      <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
+        Start with a free AI audit
       </h1>
       <p className='text-base sm:text-lg md:text-xl text-neutral-800 max-w-2xl'>
         UtahDevCo helps Utah businesses integrate LLMs and custom automation directly into QuickBooks, ServiceTitan,
