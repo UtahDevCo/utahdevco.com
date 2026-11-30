@@ -1,0 +1,10 @@
+Title: Your Staff Shouldn't Be Typing Numbers Out of PDFs in 2026
+Target: Short-form (~50-65s) | Proof: Topos (PDF ingestion, OCR, adversarial extraction & review queue)
+
+- Look at how many hours your office burns every week opening PDFs on one monitor and typing numbers into another system
+- Invoices, purchase orders, bills of lading, tax forms — it's slow, boring, and guaranteed to produce typos
+- We built a document pipeline for Topos that ingests notoriously messy Schedule K-1 tax PDFs
+- It runs OCR and multi-model AI extraction with an automated judge gate that flags anything uncertain instead of guessing
+- Humans don't type a single form from scratch anymore — they only work an exception review queue built right into their workflow
+- That's what integrated workforce AI looks like: your team isn't pasting PDFs into ChatGPT, they're reviewing exceptions in 20 minutes instead of typing for 10 hours
+- CTA: Book a free AI audit at utahdevco.com and we'll look at the exact documents eating up your team's week

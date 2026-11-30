@@ -1,0 +1,10 @@
+Title: The $60,000 Copy-Paste Problem
+Target: Short-form (~50-65s) | ICP: Utah businesses with existing software stacks (home services, wholesale, ops teams)
+
+- Walk into almost any established Utah business and you'll find the same hidden expense
+- Good staff spending 15 to 25 hours every week acting as human glue between QuickBooks, ServiceTitan, CRMs, spreadsheets, and vendor portals
+- Even teams that bought ChatGPT seats are still copying data out of one tab, pasting it into a chat window, and copying it back
+- Do the math: 20 hours a week of manual back-office labor plus typo rework quietly burns $40,000 to $60,000 a year
+- Worse, it scales linearly — every time you grow, you hire another body just to keep up with the copy-pasting
+- Real AI adoption isn't another standalone chat tab — it's integrating LLMs and automation directly into the software your team already uses
+- CTA: Book a free AI audit at utahdevco.com — we'll map your existing tools and show you exactly where AI fits before you spend a dime

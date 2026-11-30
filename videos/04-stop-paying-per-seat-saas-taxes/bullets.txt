@@ -1,0 +1,10 @@
+Title: Stop Paying Per-Seat SaaS Taxes for Tools Your Team Hates
+Target: Short-form (~50-65s) | Proof: Wiley (HelpScout replacement)
+
+- Growing companies end up paying $25,000 to $50,000 a year for disconnected SaaS tools — and their staff still copies data out of them by hand
+- Don't replace commodity plumbing like QuickBooks or Gusto
+- Do question bloated per-seat support desks, middleware, and ops portals that don't talk to your real customer database
+- On Wiley, customer support was paying for a separate HelpScout subscription completely disconnected from live customer accounts
+- We built a native help center right inside their existing Firestore app — full admin authoring, category browsing, and an AI support chat grounded in their vetted docs using Gemini embeddings
+- That let them retire HelpScout Beacon and hosted docs completely while giving customers better, database-aware answers
+- When you cut $30k–$40k a year in SaaS bloat with a focused internal tool, the payback isn't theoretical — it shows up on next month's P&L

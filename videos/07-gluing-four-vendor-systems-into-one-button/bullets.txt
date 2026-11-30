@@ -1,0 +1,9 @@
+Title: Gluing 4 Ugly Vendor Systems Into One Button
+Target: Short-form (~55-70s) | Proof: Wiley + Therapy Animal Hub
+
+- Most operational bottlenecks aren't one bad tool — they're four separate vendor systems that refuse to talk to each other
+- On Wiley, onboarding a single home phone customer required touching four enterprise backends: NetSapiens for PBX call rules, Bandwidth for phone numbers and E911, Grandstream for physical phone provisioning, and Rev.io for recurring billing
+- We wrapped all four behind one clean workflow so a parent at the kitchen table sets up a phone in minutes without anyone in ops touching four dashboards
+- On Therapy Animal Hub, we tied provider intake, a live WYSIWYG letter and signature studio, Stripe payouts, and Twilio SMS into one streamlined queue
+- Across Utah businesses — whether you're in home services, wholesale, or professional ops — it's the same stack: QuickBooks, ServiceTitan, CRMs, supplier portals, and spreadsheets
+- You don't have to rip out your core vendors to use AI or automation — you just connect a custom layer right into the tools your team already runs

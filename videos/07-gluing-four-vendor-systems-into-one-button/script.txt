@@ -1,0 +1,29 @@
+Most back-office bottlenecks come from four separate vendor systems...
+
+...that refuse to talk to each other.
+
+On Wiley, onboarding a single home phone customer required touching...
+
+...four enterprise backends.
+
+NetSapiens for PBX call rules, Bandwidth for phone numbers and E911...
+
+...Grandstream for physical phone provisioning, and Rev.io for billing.
+
+We wrapped all four behind one clean workflow...
+
+...so a parent at the kitchen table sets up a phone in minutes...
+
+...without anyone in ops opening four dashboards.
+
+On Therapy Animal Hub, we tied provider intake, a live letter studio...
+
+...with reusable signatures, Stripe payouts, and Twilio SMS into one queue.
+
+Across Utah home services, wholesale, and office teams, it's the same stack.
+
+QuickBooks, ServiceTitan, CRMs, supplier portals, and spreadsheets.
+
+You don't have to rip out your core vendors to use AI or automation.
+
+You just connect a custom layer straight into the tools your team runs.

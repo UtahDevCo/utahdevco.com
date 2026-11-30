@@ -10,37 +10,37 @@ import { Button } from '@/components/ui/button';
 import { CONSTANTS } from '../../../../constants';
 
 export const metadata: Metadata = {
-  title: '$0-Down Workflow Audit & 50% Year-1 Savings Model',
+  title: 'How the Free AI Audit Works',
   description:
-    'How UtahDevCo automates back-office workflows for $0 down and earns 50% of verifiable Year-1 savings. See worked ROI math, qualification criteria, and FAQs.',
+    'How UtahDevCo runs free AI audits for Utah businesses to identify practical LLM integrations with existing software tools, followed by a tailored roadmap and proposal.',
   alternates: { canonical: '/how-it-works' },
 };
 
 const faqs: FaqItem[] = [
   {
-    question: 'What does the $0-down Workflow & ROI Audit include?',
+    question: 'What does the free AI audit include?',
     answer:
-      'We spend 3 to 5 business days reviewing your manual back-office workflows, interviewing staff, and mapping where hours and dollars leak. You get a written Baseline & Savings Worksheet showing the bottlenecks, proposed automation, and projected 12-month savings. You keep that worksheet at $0 cost even if you do not hire us.',
+      'We spend 3 to 5 business days reviewing your daily workflows, interviewing staff, and inspecting the software your team already runs (QuickBooks, ServiceTitan, CRMs, ERPs, spreadsheets, and vendor portals). You receive a written AI and automation roadmap showing the highest-impact places to integrate LLMs into your existing tools. You keep that roadmap at zero cost even if you never hire us.',
   },
   {
-    question: 'How are Year-1 savings calculated so there are no disputes?',
+    question: 'How is this different from buying ChatGPT seats or an AI workshop?',
     answer:
-      'We do not tie fees to top-line revenue or overall P&L. Before any code is written, both sides sign off on a simple unit formula: either hard cost cuts (eliminated software subscriptions, overtime, or outsourced data entry) or verified labor hours saved multiplied by an agreed loaded hourly rate.',
+      'Prompt workshops leave employees copying company data into a standalone chat tab, which most teams stop doing within two weeks. We focus on integrating LLMs directly into your existing databases, documents, and software workflows so staff use AI naturally inside the tools they already open every day.',
   },
   {
-    question: 'What happens after Year 1?',
+    question: 'How does pricing work if we want UtahDevCo to build it?',
     answer:
-      'Starting in Month 13, you keep 100% of the ongoing savings and own the custom software and automations we built. If you want ongoing monitoring, updates, or new workflows, we offer an optional maintenance retainer.',
+      'Every company has a different software stack and priority list. After the free AI audit, we put together a tailored proposal matched to the specific integrations or internal tools you want to build first. There is zero obligation to move forward.',
   },
   {
-    question: 'Who qualifies for the $0-down, 50% savings model?',
+    question: 'Do we have to replace our current ERP, CRM, or accounting software?',
     answer:
-      'Qualifying businesses are typically $2M+ revenue operational companies (especially Utah home services or wholesale/distribution operators) with at least 15 to 20 hours per week of repetitive back-office work and direct sponsorship from the owner or operations lead.',
+      'No. Keep standard tools like QuickBooks, Gusto, ServiceTitan, or your existing ERP. We build the AI and automation layer around your current stack so your team gets immediate leverage without a painful migration.',
   },
   {
-    question: 'What if our business prefers a traditional fixed-scope fee?',
+    question: 'How fast do the first integrations go live?',
     answer:
-      'We also offer traditional fixed-scope implementation sprints for companies that prefer a one-time project fee or want to buy out the Year-1 savings share upfront at a discount.',
+      'Because senior engineers build with modern coding agents and review every commit, most initial AI workflows and custom integrations launch in 2 to 4 weeks.',
   },
 ];
 
@@ -53,64 +53,57 @@ export default function HowItWorksPage() {
       <article className='w-full max-w-4xl px-4 sm:px-6 flex flex-col gap-10'>
         <header className='flex flex-col gap-4 border-b border-neutral-200 pb-6'>
           <p className='text-xs font-bold uppercase tracking-widest text-neutral-500'>
-            Performance-based software and automation. Updated November 2026.
+            Free AI Audits for Utah Businesses. Updated November 2026.
           </p>
           <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
-            $0-down workflow audit. Pay only 50% of what you save in Year 1.
+            Start with a free AI audit. Integrate LLMs into the tools your team already uses.
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            Qualifying Utah businesses pay $0 upfront for a hands-on Workflow &amp; ROI Audit. If we build the
-            automation, UtahDevCo earns 50% of the pre-agreed, verifiable Year-1 savings and you keep the other 50%,
-            then 100% every year after.
+            Before you spend money on custom software or another AI subscription, we review your real workflows and
+            software stack for free. You walk away with a clear roadmap of where LLMs and automation will save your team
+            the most time, plus a tailored proposal if you want us to build it.
           </p>
         </header>
 
         <section className='flex flex-col gap-4'>
-          <h2 className='text-2xl sm:text-3xl font-bold'>What the math looks like</h2>
+          <h2 className='text-2xl sm:text-3xl font-bold'>Where integrated AI pays off first</h2>
           <p className='text-sm sm:text-base text-neutral-700'>
-            We measure savings against a baseline worksheet signed off before development starts, rather than noisy
-            top-line revenue.
+            During the audit, we look for repetitive workflows where connecting an LLM or custom automation to your
+            existing software eliminates hours of manual effort every week.
           </p>
           <div className='overflow-x-auto'>
             <table className='w-full border-collapse border border-neutral-300 text-sm sm:text-base'>
               <thead>
                 <tr className='bg-neutral-100 text-left'>
-                  <th className='border border-neutral-300 p-3 font-bold'>Workflow example</th>
-                  <th className='border border-neutral-300 p-3 font-bold'>Verified Year-1 savings</th>
-                  <th className='border border-neutral-300 p-3 font-bold'>You keep (Year 1)</th>
-                  <th className='border border-neutral-300 p-3 font-bold'>UtahDevCo (50%)</th>
-                  <th className='border border-neutral-300 p-3 font-bold'>You keep (Year 2+)</th>
+                  <th className='border border-neutral-300 p-3 font-bold'>Common bottleneck</th>
+                  <th className='border border-neutral-300 p-3 font-bold'>Integrated AI / automation approach</th>
+                  <th className='border border-neutral-300 p-3 font-bold'>Operational result</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
+                  <td className='border border-neutral-300 p-3 font-bold'>PDF and document re-keying</td>
                   <td className='border border-neutral-300 p-3'>
-                    Home services: automated ServiceTitan to QuickBooks reconciliation and job costing (22 hrs/wk at
-                    $38/hr loaded)
+                    OCR and multi-model LLM extraction with an exception review queue wired directly into your ERP or
+                    QuickBooks.
                   </td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$43,472</td>
-                  <td className='border border-neutral-300 p-3'>$21,736</td>
-                  <td className='border border-neutral-300 p-3'>$21,736</td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$43,472 / yr</td>
+                  <td className='border border-neutral-300 p-3'>Staff reviews flagged exceptions instead of typing forms from scratch</td>
                 </tr>
                 <tr className='bg-neutral-50'>
+                  <td className='border border-neutral-300 p-3 font-bold'>Disconnected support and ops tools</td>
                   <td className='border border-neutral-300 p-3'>
-                    Wholesale and distribution: automated PDF PO, BOL, and vendor invoice entry into ERP (1.5 FTEs
-                    avoided)
+                    Native internal tools and retrieval-backed AI assistants connected straight to your live customer
+                    database and documentation.
                   </td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$84,000</td>
-                  <td className='border border-neutral-300 p-3'>$42,000</td>
-                  <td className='border border-neutral-300 p-3'>$42,000</td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$84,000 / yr</td>
+                  <td className='border border-neutral-300 p-3'>Faster answers with zero per-seat SaaS bloat</td>
                 </tr>
                 <tr>
+                  <td className='border border-neutral-300 p-3 font-bold'>Multi-system swivel-chair work</td>
                   <td className='border border-neutral-300 p-3'>
-                    Software bloat cut: replacing legacy seat-based tools with a custom internal portal
+                    One custom workflow layer gluing together ServiceTitan, QuickBooks, CRMs, spreadsheets, or portals
+                    that lack APIs.
                   </td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$52,000</td>
-                  <td className='border border-neutral-300 p-3'>$26,000</td>
-                  <td className='border border-neutral-300 p-3'>$26,000</td>
-                  <td className='border border-neutral-300 p-3 font-bold'>$52,000 / yr</td>
+                  <td className='border border-neutral-300 p-3'>Eliminates 15+ hours a week of copy-pasting and typo rework</td>
                 </tr>
               </tbody>
             </table>
@@ -118,18 +111,17 @@ export default function HowItWorksPage() {
         </section>
 
         <section className='flex flex-col gap-4'>
-          <h2 className='text-2xl sm:text-3xl font-bold'>Who qualifies</h2>
+          <h2 className='text-2xl sm:text-3xl font-bold'>Who gets the most out of an audit</h2>
           <p className='text-sm sm:text-base text-neutral-700'>
-            Because we put our own engineering time in upfront, we only take $0-down engagements where the savings are
-            large enough to pay off for both sides:
+            We work best with established Utah businesses that already have real volume running through existing tools:
           </p>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
-            <li>$2M+ in annual revenue (typically 10 to 150 employees).</li>
-            <li>At least 15 to 20 hours a week of repetitive back-office labor, or $40,000+/yr in measurable cost leakage.</li>
-            <li>Direct involvement from the owner, GM, or controller to verify the baseline and roll out the tool with staff.</li>
+            <li>Teams spending 15+ hours a week copying data between software tools, PDFs, emails, and spreadsheets.</li>
+            <li>Owners and operations leads who want their staff using AI inside real workflows rather than isolated chat tabs.</li>
+            <li>Companies running on QuickBooks, ServiceTitan, Jobber, NetSuite, CRMs, or legacy vendor portals.</li>
           </ul>
           <p className='text-sm text-neutral-700'>
-            Industry playbooks:{' '}
+            Example industry playbooks:{' '}
             <Link className='font-bold' href='/industries/home-services'>
               Home Services
             </Link>{' '}
@@ -155,16 +147,16 @@ export default function HowItWorksPage() {
 
         <section className='flex flex-col sm:flex-row items-center justify-between gap-4 p-6 rounded-md bg-secondary text-secondary-foreground'>
           <div className='flex flex-col gap-1'>
-            <h2 className='text-xl sm:text-2xl font-bold'>Ready to see your baseline numbers?</h2>
+            <h2 className='text-xl sm:text-2xl font-bold'>Ready for your free AI audit?</h2>
             <p className='text-sm text-neutral-300'>
-              Book a 20-minute qualification call or send us the workflow that slows your office down most.
+              Book a 20-minute intro call or tell us which software tools slow your team down most.
             </p>
           </div>
           <div className='flex gap-3 shrink-0'>
             <ContactDrawer
               trigger={
                 <Button className='cursor-pointer bg-white text-black hover:bg-neutral-200' type='button'>
-                  Request audit
+                  Request free AI audit
                 </Button>
               }
             />

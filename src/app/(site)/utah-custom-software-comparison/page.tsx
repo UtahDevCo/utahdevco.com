@@ -12,7 +12,7 @@ import { CONSTANTS } from '../../../../constants';
 export const metadata: Metadata = {
   title: 'Utah Custom Software Comparison: In-House vs. Agency vs. UtahDevCo',
   description:
-    'Side-by-side comparison of hiring an in-house developer, a traditional Utah software agency, off-the-shelf SaaS, or UtahDevCo ($0-down audit + 50% Year-1 savings).',
+    'Side-by-side comparison of hiring an in-house developer, a traditional Utah software agency, off-the-shelf SaaS, or UtahDevCo for AI integration and workflow automation.',
   alternates: { canonical: '/utah-custom-software-comparison' },
 };
 
@@ -44,8 +44,8 @@ export default function ComparisonPage() {
             In-house developer vs. Utah dev agency vs. UtahDevCo
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            Non-tech Utah businesses ($2M to $30M) rarely need a $150k/yr full-time engineer or a $75k agency discovery
-            contract to eliminate manual spreadsheets. Here is how all four options compare.
+            Established Utah businesses rarely need a $150k/yr full-time engineer or a $75k agency discovery contract to
+            integrate AI into their existing tools. Here is how all four options compare.
           </p>
         </header>
 
@@ -64,19 +64,19 @@ export default function ComparisonPage() {
             </thead>
             <tbody>
               <tr>
-                <td className='border border-neutral-300 p-3 font-bold'>Upfront cost</td>
+                <td className='border border-neutral-300 p-3 font-bold'>Starting step</td>
                 <td className='border border-neutral-300 p-3'>$140k to $180k/yr loaded</td>
                 <td className='border border-neutral-300 p-3'>$35k to $150k+ upfront</td>
                 <td className='border border-neutral-300 p-3'>Low monthly, grows per seat</td>
-                <td className='border border-neutral-300 p-3 font-bold bg-neutral-50'>$0-down Workflow Audit</td>
+                <td className='border border-neutral-300 p-3 font-bold bg-neutral-50'>Free AI Audit and roadmap</td>
               </tr>
               <tr>
-                <td className='border border-neutral-300 p-3 font-bold'>Pricing model</td>
+                <td className='border border-neutral-300 p-3 font-bold'>Engagement model</td>
                 <td className='border border-neutral-300 p-3'>Fixed salary regardless of ROI</td>
-                <td className='border border-neutral-300 p-3'>Hourly or fixed bid (no ROI tie)</td>
+                <td className='border border-neutral-300 p-3'>Large upfront discovery and retainers</td>
                 <td className='border border-neutral-300 p-3'>Per-user subscription</td>
                 <td className='border border-neutral-300 p-3 font-bold bg-neutral-50'>
-                  50% of verified Year-1 savings (100% yours in Year 2+)
+                  Tailored proposal after the free audit (zero obligation)
                 </td>
               </tr>
               <tr>
@@ -101,7 +101,7 @@ export default function ComparisonPage() {
                 <td className='border border-neutral-300 p-3'>Enterprise rebrands and large teams</td>
                 <td className='border border-neutral-300 p-3'>Standard accounting, CRM, and payroll</td>
                 <td className='border border-neutral-300 p-3 font-bold bg-neutral-50'>
-                  Utah home services and wholesale/distribution back offices
+                  Utah businesses integrating AI into existing software stacks
                 </td>
               </tr>
             </tbody>
@@ -126,7 +126,7 @@ export default function ComparisonPage() {
             <p className='text-sm text-neutral-300'>
               If an off-the-shelf tool solves your problem cheaper, we will tell you on the first call.{' '}
               <Link className='text-white font-bold' href='/how-it-works'>
-                See how the $0-down audit works
+                See how the free AI audit works
               </Link>
               .
             </p>

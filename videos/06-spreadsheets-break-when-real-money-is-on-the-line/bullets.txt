@@ -1,0 +1,11 @@
+Title: Why Spreadsheets Break When Real Money Is on the Line
+Target: Short-form (~55-70s) | Proof: Trikin Capital + Topos + Therapy Animal Hub
+
+- Spreadsheets are the best prototyping tool ever invented — and the worst place to run real payouts and commissions
+- One broken formula, one stale tab, or one missed refund and you either overpay someone or spend Friday afternoon reconciling pennies
+- We've replaced high-stakes spreadsheets across multiple production systems:
+  - For Trikin Capital, commission underwriting, exposure limits, and dual approvals are enforced directly in code with integer-cent math and append-only audit logs
+  - For Topos, complex fund waterfall splits run through a deterministic calculation engine that asserts cash conservation on every single step
+  - For Therapy Animal Hub, daily clinician payouts and multi-tier affiliate commissions run automatically with live Stripe drift checks
+- Whether you're calculating HVAC technician spiffs or wholesale rep commissions against credit memos, software rules don't accidentally get overwritten by a copy-paste
+- Stop running your cash flow on someone's favorite Excel tab

@@ -98,15 +98,14 @@ export default function PayoutsReconciliationGuidePage() {
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>How this translates to Utah trades and distribution</h2>
+          <h2 className='text-2xl font-bold'>How this translates to Utah operations teams</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
             Home services companies calculating technician commissions and spiffs, or distributors reconciling sales
-            rep commissions against QuickBooks invoices and credit memos, face the exact same math. UtahDevCo builds
-            these reconciliation pipelines under our{' '}
+            rep commissions against QuickBooks invoices and credit memos, face the exact same math. Start with our{' '}
             <Link className='font-bold' href='/how-it-works'>
-              $0-down audit and 50% Year-1 savings model
-            </Link>
-            .
+              free AI audit
+            </Link>{' '}
+            to map out how automated reconciliation fits into your accounting stack.
           </p>
         </section>
 

@@ -17,7 +17,7 @@ const guides = [
     tag: 'Banking & Legacy Portals',
     title: 'Automating ACH batches and bank portals that have no API',
     summary:
-      'How we built a Playwright automation bot for Trikin Capital to draft ACH batches in MapleMark Bank and read back settlement tracking IDs while keeping a human in control of final approval.',
+      'How we built a Playwright automation bot for Trikin Capital to draft ACH batches in a banking partner portal and read back settlement tracking IDs while keeping a human in control of final approval.',
   },
   {
     slug: 'automated-payouts-and-payment-reconciliation',

@@ -11,25 +11,25 @@ const chivo = Chivo({ subsets: ['latin'], weight: ['400', '500', '700'] });
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.utahdevco.com'),
   title: {
-    default: 'UtahDevCo — Back-Office Automation & Custom Software | Pay 50% of Year-1 Savings',
+    default: 'UtahDevCo | Free AI Audits & Integrated Workforce Automation in Utah',
     template: '%s | UtahDevCo',
   },
   description:
-    'Utah custom software and back-office workflow automation for home services and wholesale/distribution companies. Start with a $0-down Workflow & ROI Audit and pay only 50% of verified Year-1 savings.',
+    'Free AI audits and custom software integrations for Utah businesses. We wire LLMs and automation directly into QuickBooks, CRMs, ERPs, and internal tools so your team uses AI inside their daily workflow.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: 'https://www.utahdevco.com',
     siteName: 'UtahDevCo',
-    title: 'UtahDevCo — Cut Manual Back-Office Work, Pay Only 50% of Year-1 Savings',
+    title: 'UtahDevCo | Free AI Audits & Integrated Workforce Automation',
     description:
-      'Based in Draper / Salt Lake City, Utah. We automate manual spreadsheets, invoicing, and ERP/QuickBooks workflows with a $0-down audit and 50% Year-1 savings pricing.',
+      'Based in Draper and Salt Lake City, Utah. Start with a free AI audit to map where LLMs and custom integrations fit into the software your team already uses.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'UtahDevCo — Pay Only 50% of What You Save in Year One',
+    title: 'UtahDevCo | Free AI Audits for Utah Businesses',
     description:
-      '$0-down workflow audit and custom automation for Utah home services and wholesale/distribution businesses.',
+      'Practical LLM integrations and workflow automation wired directly into your existing business software.',
   },
 };
 

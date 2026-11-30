@@ -1,0 +1,29 @@
+Growing companies routinely spend 25 to 50 thousand dollars a year...
+
+...on disconnected SaaS tools their staff still copies data out of by hand.
+
+Keep your commodity plumbing like QuickBooks and Gusto.
+
+Question the bloated per-seat support desks and ops portals...
+
+...that refuse to talk to your real customer database.
+
+On Wiley, customer support was paying for a separate HelpScout account...
+
+...completely cut off from live customer records.
+
+So we built a native help center right inside their existing Firestore app.
+
+It has full admin authoring, category browsing...
+
+...and an AI support chat grounded in their vetted documentation...
+
+...using Gemini embeddings.
+
+That let Wiley retire HelpScout Beacon and hosted docs completely...
+
+...while giving customers better answers tied to real account data.
+
+When you cut 30 to 40 thousand dollars a year in software bloat...
+
+...the payback shows up on next month's P&L.

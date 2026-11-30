@@ -1,0 +1,29 @@
+For the last 15 years, the rule for mid-sized businesses was simple.
+
+Always buy off-the-shelf SaaS, and never build custom software.
+
+That rule made sense when a custom internal tool cost 100 thousand dollars...
+
+...and took six months to ship.
+
+Coding agents just flipped that math upside down.
+
+A small senior team using AI coding agents can now ship custom integrations...
+
+...LLM workflows, and internal tools in two to four weeks.
+
+We are doing it right now across real production businesses.
+
+Hosted bank bots for Trikin, AI-backed support tools for Wiley...
+
+...PDF extraction pipelines for Topos...
+
+...and payout and template studios for Therapy Animal Hub.
+
+You no longer have to bend your team around rigid software...
+
+...or bolt on another disconnected AI subscription.
+
+Custom AI workflows built into your existing stack...
+
+...are finally cheaper than the manual workarounds.

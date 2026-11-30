@@ -35,10 +35,9 @@ export const organizationSchema = {
   url: 'https://www.utahdevco.com',
   logo: 'https://www.utahdevco.com/images/logos/udc-background-square.png',
   image: 'https://www.utahdevco.com/images/logos/udc-background-square.png',
-  priceRange: '50% of verified Year-1 savings ($0-down audit)',
   email: 'hey@utahdevco.com',
   description:
-    'Utah custom software and back-office workflow automation studio for non-tech businesses. $0-down Workflow & ROI Audit and 50% Year-1 verified savings pricing.',
+    'Utah custom software and practical AI integration studio. Start with a free AI audit to map where LLMs and automation plug directly into your existing business software.',
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Draper',
@@ -72,18 +71,18 @@ export const organizationSchema = {
     itemListElement: [
       {
         '@type': 'Offer',
-        name: '$0-Down Workflow & ROI Audit',
+        name: 'Free AI Audit',
         price: '0',
         priceCurrency: 'USD',
         description:
-          'Free operational workflow audit for qualifying $2M+ businesses that produces a signed baseline and projected annual savings worksheet.',
+          'Free AI and workflow audit for Utah businesses identifying practical LLM integrations with existing software tools, followed by a tailored roadmap.',
         url: 'https://www.utahdevco.com/how-it-works',
       },
       {
         '@type': 'Offer',
-        name: 'Custom Workflow Automation (50% Year-1 Savings Split)',
+        name: 'Integrated Workforce AI & Custom Automation',
         description:
-          'Custom internal tools, bank/ERP/QuickBooks/ServiceTitan integrations, and practical AI document automation paid as 50% of verified Year-1 cost and labor savings.',
+          'Custom internal tools, LLM workflows, and bank, ERP, QuickBooks, CRM, and ServiceTitan integrations built by senior engineers.',
         url: 'https://www.utahdevco.com/how-it-works',
       },
       {

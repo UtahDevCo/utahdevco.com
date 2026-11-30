@@ -282,7 +282,7 @@ export function ContactDrawer({ trigger }: ContactDrawerProps) {
 
                   <div className='flex flex-col gap-1.5'>
                     <label className='text-sm font-medium text-neutral-800' htmlFor='contact-message'>
-                      What manual process is costing your team the most time?
+                      What software tools and manual workflows are slowing your team down?
                     </label>
                     <textarea
                       className='min-h-[120px] rounded-md border border-neutral-300 px-3 py-2 text-sm focus:border-neutral-900 focus:outline-hidden'
@@ -290,7 +290,7 @@ export function ContactDrawer({ trigger }: ContactDrawerProps) {
                       maxLength={5000}
                       name='message'
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder='Tell us about the spreadsheets, data entry, invoicing, or software glue slowing your office down...'
+                      placeholder='Tell us about the software stack, spreadsheets, PDFs, or repetitive work you want to streamline with AI...'
                       required
                       value={message}
                     />

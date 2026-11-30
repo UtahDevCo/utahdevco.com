@@ -10,9 +10,9 @@ import { Button } from '@/components/ui/button';
 import { CONSTANTS } from '../../../../../constants';
 
 export const metadata: Metadata = {
-  title: 'Home Services Back-Office Automation in Utah (HVAC, Plumbing, Electrical)',
+  title: 'Home Services AI & Back-Office Automation in Utah (HVAC, Plumbing, Electrical)',
   description:
-    'Custom workflow automation for Utah HVAC, plumbing, electrical, and roofing companies ($3M to $20M). Automate ServiceTitan/Jobber to QuickBooks reconciliation and job costing for $0 down and 50% of Year-1 savings.',
+    'Integrated AI workflows and custom back-office automation for Utah HVAC, plumbing, electrical, and roofing companies. Start with a free AI audit.',
   alternates: { canonical: '/industries/home-services' },
 };
 
@@ -20,17 +20,17 @@ const faqs: FaqItem[] = [
   {
     question: 'Do we have to replace ServiceTitan, Jobber, or Housecall Pro?',
     answer:
-      'No. We build lightweight glue software and automated workflows around the field-service and accounting tools you already use, removing the manual exports, spreadsheet checks, and QuickBooks cleanup your office staff does every week.',
+      'No. We build lightweight AI and automation workflows around the field-service and accounting tools you already use, removing the manual exports, spreadsheet checks, and QuickBooks cleanup your office staff does every week.',
   },
   {
     question: 'How is this different from generic AI voice-bot agencies?',
     answer:
-      'Most AI agencies sell one-size-fits-all missed-call chatbots. UtahDevCo is a senior engineering studio in Draper, Utah that fixes deeper back-office bottlenecks: job costing, payroll and commission reconciliation, PO matching, and QuickBooks sync, all backed by our 50% Year-1 savings model.',
+      'Most AI agencies sell one-size-fits-all missed-call chatbots. UtahDevCo is a senior engineering studio in Draper, Utah that wires LLMs and automation directly into deeper back-office bottlenecks: job costing, payroll and commission reconciliation, PO matching, and QuickBooks sync.',
   },
   {
     question: 'How fast can a Utah home services company see results?',
     answer:
-      'The $0-down Workflow & ROI Audit takes 3 to 5 business days. Most first automations go live in 2 to 4 weeks, so your office feels the time savings inside the first month.',
+      'The free AI audit takes 3 to 5 business days and gives you a concrete roadmap. Most initial integrations go live in 2 to 4 weeks, so your office feels the time savings inside the first month.',
   },
 ];
 
@@ -46,12 +46,12 @@ export default function HomeServicesPage() {
             Utah Home Services: HVAC, Plumbing, Electrical, Roofing
           </p>
           <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
-            Back-office automation for Utah home services companies
+            AI and back-office automation for Utah home services companies
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            If your $3M to $20M HVAC, plumbing, electrical, or roofing shop is spending 20+ hours a week reconciling
-            ServiceTitan or Jobber with QuickBooks, matching supplier POs, and calculating technician commissions in
-            spreadsheets, UtahDevCo automates it for $0 down and earns 50% of your verified Year-1 savings.
+            If your HVAC, plumbing, electrical, or roofing shop spends hours every week reconciling ServiceTitan or
+            Jobber with QuickBooks, matching supplier PDFs, and calculating technician commissions in spreadsheets,
+            start with a free AI audit to map where LLMs and custom integrations fit into your existing tools.
           </p>
         </header>
 
@@ -132,16 +132,16 @@ export default function HomeServicesPage() {
 
         <section className='flex flex-col sm:flex-row items-center justify-between gap-4 p-6 rounded-md bg-secondary text-secondary-foreground'>
           <div className='flex flex-col gap-1'>
-            <h2 className='text-xl sm:text-2xl font-bold'>Book a $0-down home services audit</h2>
+            <h2 className='text-xl sm:text-2xl font-bold'>Book a free AI audit for your shop</h2>
             <p className='text-sm text-neutral-300'>
-              We can visit your Wasatch Front office or meet on Zoom and map your exact annual savings.
+              We can visit your Wasatch Front office or meet on Zoom and map where AI fits into your existing tools.
             </p>
           </div>
           <div className='flex gap-3 shrink-0'>
             <ContactDrawer
               trigger={
                 <Button className='cursor-pointer bg-white text-black hover:bg-neutral-200' type='button'>
-                  Request audit
+                  Request free AI audit
                 </Button>
               }
             />

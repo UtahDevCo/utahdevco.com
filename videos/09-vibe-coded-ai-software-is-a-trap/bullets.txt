@@ -1,0 +1,11 @@
+Title: Why "Vibe-Coded" AI Software Is a Trap for Real Businesses
+Target: Short-form (~55-70s) | Proof: Senior oversight + Trikin & Therapy Animal Hub guardrails
+
+- Yes, AI coding agents can build an internal app in a weekend now
+- And if nobody senior reviews the code, it will quietly blow up your accounting on Tuesday
+- AI loves subtle shortcuts: using floating-point math that loses pennies, caching live balances so limits get bypassed, or firing duplicate payouts when a job retries
+- That's why every line of agent-written code at UtahDevCo is architected and reviewed by a senior engineer
+- On Trikin Capital, we forbid caching on money paths, enforce integer cents, and lock evidence tables to append-only
+- On Therapy Animal Hub, payout runners default to dry-run and acquire database locks so a glitch can never double-pay a clinician
+- AI gives you the speed; senior engineering gives you software you can actually trust with real money
+- Don't hand your back office to a weekend prompt — get the speed without the landmines

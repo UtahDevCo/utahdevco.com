@@ -10,9 +10,9 @@ import { Button } from '@/components/ui/button';
 import { CONSTANTS } from '../../../../../constants';
 
 export const metadata: Metadata = {
-  title: 'Wholesale & Distribution Workflow Automation in Utah',
+  title: 'Wholesale & Distribution AI Workflow Automation in Utah',
   description:
-    'Automate PDF purchase orders, bills of lading, vendor invoice matching, and ERP-to-QuickBooks sync for Utah wholesale and distribution companies. $0-down audit, pay 50% of Year-1 savings.',
+    'Integrate LLMs and automation with your ERP and QuickBooks to handle PDF purchase orders, bills of lading, and vendor invoice matching for Utah distributors. Start with a free AI audit.',
   alternates: { canonical: '/industries/wholesale-distribution' },
 };
 
@@ -20,7 +20,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Can you automate messy PDF purchase orders and vendor invoices without replacing our ERP?',
     answer:
-      'Yes. We build document-parsing pipelines that read emailed PDFs, spreadsheets, and packing slips, validate line items and pricing against your ERP or QuickBooks, and flag only true exceptions for human review so you keep your existing ERP.',
+      'Yes. We build LLM document-parsing pipelines that read emailed PDFs, spreadsheets, and packing slips, validate line items and pricing against your ERP or QuickBooks, and flag only true exceptions for human review so you keep your existing ERP.',
   },
   {
     question: 'What ERPs and accounting systems do you integrate with?',
@@ -28,9 +28,9 @@ const faqs: FaqItem[] = [
       'We integrate with QuickBooks Online and Desktop, NetSuite, Fishbowl, Acumatica, Epicor/Eclipse, and custom SQL or CSV-based legacy systems common across Utah distribution and light manufacturing.',
   },
   {
-    question: 'How big are typical Year-1 savings for a distributor?',
+    question: 'What does the free AI audit deliver for a wholesale distributor?',
     answer:
-      'Mid-sized distributors ($5M to $30M) routinely spend $60,000 to $150,000+ per year on manual order entry, 3-way PO/BOL/invoice matching, and customer status inquiries. Under our 50% Year-1 savings split, you keep half in Year 1 and 100% from Year 2 onward.',
+      'We review your order entry, 3-way PO/BOL/invoice matching, and ERP-to-QuickBooks workflows with your team and hand you a written roadmap showing where integrated AI and automation can eliminate manual work, plus a tailored proposal if you want us to build it.',
   },
 ];
 
@@ -46,12 +46,12 @@ export default function WholesaleDistributionPage() {
             Utah I-15 Corridor: Wholesale, Distribution, Light Manufacturing
           </p>
           <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
-            Workflow and order-entry automation for Utah wholesale and distribution
+            AI workflow and order-entry automation for Utah wholesale and distribution
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
             If your team spends hours every day re-keying emailed PDF purchase orders, matching bills of lading to
-            vendor invoices, or manually syncing inventory between your ERP and QuickBooks, UtahDevCo automates the
-            pipeline for $0 down and earns 50% of your verified Year-1 savings.
+            vendor invoices, or manually syncing inventory between your ERP and QuickBooks, start with a free AI audit
+            to see how LLMs and custom integrations can plug straight into your current systems.
           </p>
         </header>
 
@@ -133,16 +133,16 @@ export default function WholesaleDistributionPage() {
 
         <section className='flex flex-col sm:flex-row items-center justify-between gap-4 p-6 rounded-md bg-secondary text-secondary-foreground'>
           <div className='flex flex-col gap-1'>
-            <h2 className='text-xl sm:text-2xl font-bold'>Book a $0-down distribution workflow audit</h2>
+            <h2 className='text-xl sm:text-2xl font-bold'>Book a free AI audit for your distribution team</h2>
             <p className='text-sm text-neutral-300'>
-              Show us one week of PDF orders or AP matching and we will quantify your Year-1 savings for free.
+              Show us one week of PDF orders or AP matching and we will map out an integrated AI workflow for free.
             </p>
           </div>
           <div className='flex gap-3 shrink-0'>
             <ContactDrawer
               trigger={
                 <Button className='cursor-pointer bg-white text-black hover:bg-neutral-200' type='button'>
-                  Request audit
+                  Request free AI audit
                 </Button>
               }
             />

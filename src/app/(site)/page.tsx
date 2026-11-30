@@ -29,7 +29,7 @@ export default function Home() {
     <main className='flex flex-col gap-10 items-center min-h-screen max-w-viewport w-screen border-solid border-l-primary border-r-primary'>
       <Header />
       <FirstHero />
-      <SavingsModelOverview />
+      <AuditOverview />
       <IndustryTracks />
       <Heroes />
       <CTA />
@@ -43,79 +43,79 @@ function FirstHero() {
   return (
     <section className='flex flex-col items-center justify-center gap-6 pt-6 sm:pt-10 pb-6 px-4 w-full max-w-4xl text-center'>
       <p className='text-xs sm:text-sm font-bold uppercase tracking-widest text-neutral-600'>
-        Draper and Salt Lake City, Utah. Back-office software and workflow automation.
+        Draper and Salt Lake City, Utah. Practical AI integration and custom software.
       </p>
       <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold border-2 border-primary-foreground rounded-xs py-3 px-4 leading-tight'>
-        Cut manual back-office work.
+        Put AI inside the software your team already uses.
         <br />
-        Pay only 50% of what you save in Year 1.
+        Start with a free AI audit.
       </h1>
       <p className='text-base sm:text-lg md:text-xl text-neutral-800 max-w-2xl'>
-        UtahDevCo replaces repetitive spreadsheets, manual data entry, and disconnected software for Utah home
-        services and wholesale/distribution companies. Every engagement starts with a $0-down Workflow &amp; ROI Audit.
-        If we cannot save you verifiable money, you pay nothing.
+        UtahDevCo helps Utah businesses integrate LLMs and custom automation directly into QuickBooks, ServiceTitan,
+        CRMs, ERPs, spreadsheets, and vendor portals. Every engagement starts with a free AI audit so you see exactly
+        where AI fits before you spend a dollar.
       </p>
       <div className='flex flex-col sm:flex-row gap-4 pt-2'>
         <Button asChild className='w-56 md:text-base md:py-6 no-underline' variant='cta'>
           <a href={CONSTANTS.META.BOOKING_URL} rel='noopener noreferrer' target='_blank'>
-            Book your $0-down audit
+            Book your free AI audit
           </a>
         </Button>
         <Button asChild className='w-56 md:text-base md:py-6 no-underline' variant='outline'>
-          <Link href='/how-it-works'>See the 50% savings math</Link>
+          <Link href='/how-it-works'>See how the audit works</Link>
         </Button>
       </div>
     </section>
   );
 }
 
-function SavingsModelOverview() {
+function AuditOverview() {
   return (
     <section className='w-full px-4 sm:px-6 max-w-5xl'>
       <div className='border-2 border-secondary rounded-md p-6 sm:p-8 flex flex-col gap-6'>
         <div className='flex flex-col gap-2'>
-          <h2 className='text-2xl sm:text-3xl font-bold'>How the $0-down, 50% Year-1 savings model works</h2>
+          <h2 className='text-2xl sm:text-3xl font-bold'>How the free AI audit works</h2>
           <p className='text-sm sm:text-base text-neutral-700'>
-            Most software agencies charge $40,000+ upfront before your team sees a result. We tie our fee to
-            measurable operational savings that both sides sign off on before we write code.
+            Handing out ChatGPT logins rarely sticks. Real AI adoption happens when LLMs connect directly to the tools
+            and data your staff already open every morning.
           </p>
         </div>
 
         <div className='grid grid-cols-1 md:grid-cols-3 gap-5'>
           <div className='flex flex-col gap-2 p-4 rounded-md bg-neutral-50 border border-neutral-200'>
-            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 1: $0 down</span>
-            <h3 className='text-lg font-bold'>Free workflow and ROI audit</h3>
+            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 1: Free</span>
+            <h3 className='text-lg font-bold'>AI and workflow audit</h3>
             <p className='text-sm text-neutral-700'>
-              We shadow your office or warehouse workflows, measure the hours and hard dollars being lost, and give you
-              a written Baseline &amp; Savings Worksheet.
+              We sit down with your team, inspect your existing software stack, and find the manual copy-pasting, PDF
+              entry, and disconnected processes slowing people down.
             </p>
           </div>
 
           <div className='flex flex-col gap-2 p-4 rounded-md bg-neutral-50 border border-neutral-200'>
-            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 2: 2 to 4 weeks</span>
-            <h3 className='text-lg font-bold'>We build and deploy</h3>
+            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 2: Written roadmap</span>
+            <h3 className='text-lg font-bold'>Concrete recommendations</h3>
             <p className='text-sm text-neutral-700'>
-              Senior engineers build custom internal tools, QuickBooks, ERP, and ServiceTitan integrations, and
-              automated document pipelines, then roll them out directly with your staff.
+              You get a clear plan showing where LLMs and automation can plug straight into your current tools, plus a
+              tailored proposal if you want us to build it.
             </p>
           </div>
 
           <div className='flex flex-col gap-2 p-4 rounded-md bg-neutral-50 border border-neutral-200'>
-            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 3: Year 1 only</span>
-            <h3 className='text-lg font-bold'>50/50 savings split</h3>
+            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>Step 3: 2 to 4 weeks</span>
+            <h3 className='text-lg font-bold'>Build and team rollout</h3>
             <p className='text-sm text-neutral-700'>
-              You pay 50% of the agreed, verifiable Year-1 savings (billed monthly or quarterly). Starting in Year 2,
-              you keep 100% of the savings.
+              Senior engineers build the integrations, internal tools, and document pipelines, then roll them out
+              directly with your staff so adoption actually sticks.
             </p>
           </div>
         </div>
 
         <div className='flex flex-wrap items-center justify-between gap-4 pt-2 border-t border-neutral-200 text-sm'>
           <p className='text-neutral-700'>
-            Who qualifies: $2M+ operational businesses with at least 15 hours a week of repetitive back-office work.
+            Best fit: established Utah businesses whose teams already run on QuickBooks, CRMs, ERPs, or industry portals.
           </p>
           <Link className='font-bold' href='/how-it-works'>
-            Read full terms and example math
+            Read what is included in the audit
           </Link>
         </div>
       </div>
@@ -127,9 +127,9 @@ function IndustryTracks() {
   return (
     <section className='w-full px-4 sm:px-6 max-w-5xl flex flex-col gap-5'>
       <div className='flex flex-col gap-1'>
-        <h2 className='text-2xl sm:text-3xl font-bold'>Built for non-tech Utah operators</h2>
+        <h2 className='text-2xl sm:text-3xl font-bold'>Built for established Utah businesses</h2>
         <p className='text-sm sm:text-base text-neutral-700'>
-          We focus on two high-volume industries where manual back-office work often costs six figures a year.
+          We work across Utah operations teams, with deep playbooks in home services and wholesale distribution.
         </p>
       </div>
 
@@ -139,14 +139,14 @@ function IndustryTracks() {
             <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>
               HVAC, Plumbing, Electrical, Roofing
             </span>
-            <h3 className='text-xl sm:text-2xl font-bold'>Home services back-office automation</h3>
+            <h3 className='text-xl sm:text-2xl font-bold'>Home services AI and back-office automation</h3>
             <p className='text-sm sm:text-base text-neutral-700'>
-              Stop double-entering data between ServiceTitan or Jobber and QuickBooks, automate job costing and margin
-              alerts, and cut manual dispatch and estimate follow-up.
+              Stop double-entering data between ServiceTitan or Jobber and QuickBooks, extract supplier PDFs
+              automatically, and cut manual dispatch and estimate follow-up.
             </p>
           </div>
           <Link className='font-bold text-sm sm:text-base' href='/industries/home-services'>
-            See home services workflows and ROI math
+            See home services AI workflows
           </Link>
         </article>
 
@@ -155,14 +155,14 @@ function IndustryTracks() {
             <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>
               Wholesale, Distribution, Light Manufacturing
             </span>
-            <h3 className='text-xl sm:text-2xl font-bold'>Wholesale and distribution automation</h3>
+            <h3 className='text-xl sm:text-2xl font-bold'>Wholesale and distribution AI workflows</h3>
             <p className='text-sm sm:text-base text-neutral-700'>
               Stop paying office staff to re-key PDF purchase orders, bills of lading, and vendor invoices. We connect
-              your ERP, QuickBooks, and spreadsheets into one auditable pipeline.
+              LLMs, your ERP, QuickBooks, and spreadsheets into one auditable pipeline.
             </p>
           </div>
           <Link className='font-bold text-sm sm:text-base' href='/industries/wholesale-distribution'>
-            See wholesale and distribution workflows and ROI math
+            See wholesale and distribution workflows
           </Link>
         </article>
       </div>
@@ -210,16 +210,16 @@ function CTA() {
   return (
     <section className='flex flex-col items-center justify-center gap-8 py-5 sm:py-8 px-4'>
       <div className='flex flex-col items-center justify-center gap-4 text-center max-w-2xl'>
-        <h2 className='text-2xl sm:text-3xl md:text-5xl font-bold py-1 px-2'>Start with a $0-down audit</h2>
+        <h2 className='text-2xl sm:text-3xl md:text-5xl font-bold py-1 px-2'>Start with a free AI audit</h2>
         <p className='text-sm sm:text-lg md:text-xl text-neutral-800'>
-          Show us the spreadsheets or software bottlenecks slowing your team down. We will tell you plainly whether
-          custom automation can save you $40,000+ over the next 12 months.
+          Show us the software, spreadsheets, and repetitive tasks slowing your team down. We will map out practical
+          ways to wire LLMs and automation directly into your existing tools.
         </p>
         <div className='flex flex-col sm:flex-row gap-4 md:gap-8 py-4'>
           <ContactDrawer
             trigger={
               <Button className='w-48 sm:w-52 md:text-lg md:py-6 cursor-pointer' type='button' variant='default'>
-                Request free audit
+                Request free AI audit
               </Button>
             }
           />

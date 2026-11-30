@@ -1,0 +1,35 @@
+Most owners assume that if a bank or vendor portal has no API...
+
+...their staff is stuck clicking through it forever.
+
+We hit that exact wall building the operations platform for Trikin Capital.
+
+Every time Trikin funded a commission, somebody had to export a batch file...
+
+...log into their banking partner's portal...
+
+...pick the next valid business day around bank holidays, upload the file...
+
+...copy the tracking ID back, and check statuses every day.
+
+We're expecting an API integration from that banking partner eventually...
+
+...but it has been slow, and waiting on them wasn't an option.
+
+So we built a hosted browser bot with Playwright...
+
+...and it has been a lifesaver.
+
+It targets accessible labels instead of fragile page styling...
+
+...verifies every input before clicking submit, and checks the date...
+
+...to catch bank holiday calendar glitches automatically.
+
+Then it reads the Activity Center and syncs tracking IDs...
+
+...and Processed or Cancelled statuses straight back to Trikin's ledger.
+
+The same pattern works for distributor, warranty, and state tax portals.
+
+You don't have to wait for your vendor to modernize.

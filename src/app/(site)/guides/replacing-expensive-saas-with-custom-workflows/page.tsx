@@ -89,15 +89,14 @@ export default function ReplacingSaasGuidePage() {
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>Cutting software bloat with $0 upfront</h2>
+          <h2 className='text-2xl font-bold'>Cutting software bloat with integrated AI</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
-            When you replace $40,000+ a year in seat-based SaaS or manual provisioning work with a focused internal
-            tool, the savings are straightforward to measure. Under UtahDevCo&apos;s{' '}
+            When you replace seat-based SaaS or manual provisioning with an internal tool wired straight into your live
+            database and LLMs, your team works faster without copying data between tabs. Start with our{' '}
             <Link className='font-bold' href='/how-it-works'>
-              50% Year-1 savings model
-            </Link>
-            , you pay $0 for the audit, split the verified Year-1 savings 50/50, and keep 100% of the savings from Year
-            2 onward.
+              free AI audit
+            </Link>{' '}
+            and we will map out what makes sense to keep and what can be consolidated cleanly.
           </p>
         </section>
 
@@ -115,7 +114,7 @@ export default function ReplacingSaasGuidePage() {
           <div className='flex flex-col gap-1'>
             <h2 className='text-xl font-bold'>Paying for SaaS tools your team still copies out of?</h2>
             <p className='text-sm text-neutral-300'>
-              Let&apos;s audit your stack for $0 down and see what can be consolidated cleanly.
+              Book a free AI audit and we will map what can be consolidated and integrated cleanly.
             </p>
           </div>
           <div className='flex gap-3 shrink-0'>

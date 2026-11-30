@@ -1,0 +1,29 @@
+Spreadsheets are the best prototyping tool ever invented...
+
+...and the worst place to run real payouts and commissions.
+
+One broken formula, one stale tab, or one missed refund...
+
+...and you either overpay somebody or spend Friday chasing pennies.
+
+We have replaced high-stakes spreadsheets across multiple live systems.
+
+For Trikin Capital, underwriting rules, exposure limits, and dual approvals...
+
+...are enforced in code with integer-cent math and append-only audit logs.
+
+For Topos, complex fund waterfall splits run through a deterministic engine...
+
+...that checks cash conservation on every single step.
+
+For Therapy Animal Hub, daily clinician payouts and affiliate commissions...
+
+...run automatically with live Stripe drift checks.
+
+Whether you are calculating HVAC tech spiffs...
+
+...or wholesale rep commissions against credit memos...
+
+...software rules don't get overwritten by an accidental copy-paste.
+
+Stop running your cash flow on someone's favorite Excel tab.

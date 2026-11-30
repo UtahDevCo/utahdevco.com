@@ -1,0 +1,29 @@
+Yes, AI coding agents can build an internal app in a weekend now.
+
+And if nobody senior reviews that code...
+
+...it will blow up your accounting on Tuesday.
+
+AI loves subtle shortcuts.
+
+It uses floating-point math that loses pennies, caches live balances...
+
+...so spending limits get bypassed, or fires duplicate payouts on a retry.
+
+That is why every line of agent-written code at UtahDevCo...
+
+...is architected and reviewed by a senior engineer.
+
+On Trikin Capital, we forbid caching on money paths, enforce integer cents...
+
+...and lock every evidence table to append-only.
+
+On Therapy Animal Hub, payout runners default to dry-run...
+
+...and grab database locks so a glitch can never double-pay a clinician.
+
+AI gives you the speed.
+
+Senior engineering gives you software you can trust with real money.
+
+Get the speed without the landmines.

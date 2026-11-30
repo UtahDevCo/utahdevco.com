@@ -1,0 +1,12 @@
+Title: Your Bank Doesn't Have an API — We Automated It Anyway
+Target: Short-form (~55-70s) | Proof: Trikin Capital (banking partner Playwright bot)
+
+- Most business owners think if a bank or vendor portal doesn't have an API, their staff is stuck clicking through it forever
+- We hit that exact wall building the operations platform for Trikin Capital
+- Every time Trikin funded a commission, someone had to export a batch file, log into their banking partner's portal, pick the next valid business day around holidays, upload the file, copy the tracking ID back, and check statuses every day
+- We're expecting an API integration from the banking partner eventually, but it's been slow — so waiting on them wasn't an option
+- We built a hosted browser bot with Playwright, and it's been a lifesaver in the meantime
+- Instead of brittle CSS selectors that break on every redesign, it targets accessible roles and labels and verifies every field before clicking submit
+- It even checks that the settlement date falls within 5 days to catch holiday calendar glitches automatically
+- Then it reads the bank's Activity Center and syncs tracking IDs and Processed/Cancelled statuses straight back to Trikin's ledger
+- Same pattern works for regional banks, distributor portals, warranty sites, and state tax portals — you don't have to wait for your vendor to modernize

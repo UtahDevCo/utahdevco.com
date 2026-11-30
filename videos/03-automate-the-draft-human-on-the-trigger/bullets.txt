@@ -1,0 +1,10 @@
+Title: Automate the Draft, Keep the Human on the Trigger
+Target: Short-form (~55-70s) | Proof: Trikin Capital + Therapy Animal Hub
+
+- The first objection I hear when talking about automating banking or payouts: "I'm not letting a bot wire money out of my account"
+- Good — you shouldn't
+- The right rule for financial automation is simple: automate the prep work, keep a human on the trigger
+- In our banking partner bot for Trikin Capital, the bot only drafts the ACH batch and syncs back tracking IDs — an authorized human still logs in and clicks approve
+- On Therapy Animal Hub, where we automated daily Stripe payouts to licensed clinicians and monthly payouts to affiliates, we built dry-run-by-default scripts, database locks to prevent double-pays, and 2-day and 7-day clearance windows
+- We also run an independent read-only drift monitor that checks live Stripe charges against the database to catch dropped refund webhooks before month-end
+- You eliminate 95% of the manual drudgery while actually making your financial controls tighter than a human typing into a browser

@@ -1,0 +1,11 @@
+Title: What a Free AI Audit Actually Looks Like
+Target: Short-form (~55-70s) | Offer: Free AI Audit -> integrated workforce LLM roadmap + tailored proposal
+
+- Most companies try to "adopt AI" by buying everyone a ChatGPT login and hoping for the best
+- Two weeks later, half the team stopped using it, and the other half is copy-pasting company data into a browser tab
+- Real AI ROI happens when LLMs are wired directly into the software your team already uses every day
+- That is why we start every engagement at UtahDevCo with a free AI audit
+- We sit down with your team, look at your actual stack — QuickBooks, ServiceTitan, CRMs, spreadsheets, vendor portals — and find the repetitive bottlenecks
+- Then we hand you a concrete roadmap showing where LLMs and custom automation can plug straight into your existing tools
+- If you want us to build it, we put together a tailored proposal — and if you want to take the roadmap and run with it yourself, it's yours
+- Book your free AI audit at utahdevco.com

@@ -12,7 +12,7 @@ import { CONSTANTS } from '../../../../../constants';
 export const metadata: Metadata = {
   title: 'Automating ACH Batches & Bank Portals Without an API',
   description:
-    'How UtahDevCo automates legacy bank portals and ACH batch uploads using Playwright and human-in-the-loop approval, based on our production MapleMark Bank bot for Trikin Capital.',
+    'How UtahDevCo automates legacy bank portals and ACH batch uploads using Playwright and human-in-the-loop approval, based on our production banking partner bot for Trikin Capital.',
   alternates: { canonical: '/guides/automating-bank-portals-without-apis' },
 };
 
@@ -20,7 +20,7 @@ const faqs: FaqItem[] = [
   {
     question: 'Is it safe to automate a bank portal that has no API?',
     answer:
-      'Yes, when you separate drafting from final approval. In our production MapleMark Bank automation for Trikin Capital, the bot drafts the ACH batch and reads back settlement tracking IDs, while a human executive still reviews and approves the transfer inside the bank.',
+      'Yes, when you separate drafting from final approval. In our production banking partner automation for Trikin Capital, the bot drafts the ACH batch and reads back settlement tracking IDs, while a human executive still reviews and approves the transfer inside the bank.',
   },
   {
     question: 'What happens if the bank changes its login screen or asks for 2FA?',
@@ -54,13 +54,13 @@ export default function BankPortalsGuidePage() {
             Automating ACH batches and bank portals that have no API
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            Regional business banks and legacy vendor portals rarely offer modern APIs. When we built the operations
-            platform for{' '}
+            Regional business banks and legacy vendor portals rarely offer modern APIs, or their API rollouts move
+            slowly. When we built the operations platform for{' '}
             <Link className='font-bold' href='/work/trikin-capital'>
               Trikin Capital
             </Link>
-            , we automated ACH batch uploads and settlement tracking against MapleMark Bank using Playwright while
-            keeping a human in control of final release.
+            , we automated ACH batch uploads and settlement tracking against their banking partner using Playwright
+            while keeping a human in control of final release.
           </p>
         </header>
 
@@ -68,14 +68,14 @@ export default function BankPortalsGuidePage() {
           <h2 className='text-2xl font-bold'>The problem</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
             Every time Trikin funded a leasing agent&apos;s commission receivable, an operations person had to export a
-            batch file, log into MapleMark Bank, pick the next valid business settlement date around weekends and bank
-            holidays, upload the file, copy the bank&apos;s tracking ID back into Trikin, and check the Activity Center
-            every day until the batch moved from Drafted to Processed.
+            batch file, log into their banking partner&apos;s portal, pick the next valid business settlement date
+            around weekends and bank holidays, upload the file, copy the bank&apos;s tracking ID back into Trikin, and
+            check the Activity Center every day until the batch moved from Drafted to Processed. An API integration was
+            expected eventually, but waiting on it was not an option.
           </p>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
-            That same manual loop shows up across Utah wholesale distributors and home services offices: uploading
-            ACH vendor runs, pulling daily settlement reports, or keying invoices into a supplier portal that has no
-            API.
+            That same manual loop shows up across Utah businesses: uploading ACH vendor runs, pulling daily settlement
+            reports, or keying invoices into a supplier portal that has no API.
           </p>
         </section>
 
@@ -84,7 +84,7 @@ export default function BankPortalsGuidePage() {
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
               Human-in-the-loop dual approval: the bot only drafts the ACH batch in the bank. Money never moves until an
-              authorized signer reviews and clicks approve inside MapleMark Bank.
+              authorized signer reviews and clicks approve inside the banking portal.
             </li>
             <li>
               Accessible-name selectors instead of brittle CSS classes: every click targets semantic roles and labels
@@ -104,16 +104,15 @@ export default function BankPortalsGuidePage() {
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>Where this applies in home services and wholesale</h2>
+          <h2 className='text-2xl font-bold'>Where this applies across Utah businesses</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
             If your accounting or ops team spends 10 to 25 hours a week logging into bank portals, state tax portals,
             manufacturer warranty sites, or distributor portals with no API, you do not have to wait for the vendor to
-            modernize. We can wrap the portal in a guarded browser worker that drafts entries and reconciles statuses
-            automatically under our{' '}
+            modernize. Start with our{' '}
             <Link className='font-bold' href='/how-it-works'>
-              $0-down audit and 50% Year-1 savings model
-            </Link>
-            .
+              free AI audit
+            </Link>{' '}
+            and we will map out how to wrap those portals safely into your existing tools.
           </p>
         </section>
 

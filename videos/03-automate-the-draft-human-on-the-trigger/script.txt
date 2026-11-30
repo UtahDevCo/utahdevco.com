@@ -1,0 +1,33 @@
+The first objection I hear about automating banking or payouts is obvious.
+
+I'm not letting a bot wire money out of my account.
+
+<pause>
+
+Good. You shouldn't.
+
+The rule for financial automation is simple.
+
+Automate the prep work, and keep a human on the trigger.
+
+In our banking partner bot for Trikin Capital...
+
+...the bot only drafts the ACH batch and syncs back tracking IDs.
+
+An authorized human still logs into the bank and clicks approve.
+
+On Therapy Animal Hub, we automated daily Stripe payouts to clinicians...
+
+...and monthly payouts to affiliates.
+
+Those payout scripts default to dry-run mode, use database locks...
+
+...to prevent double-pays, and wait two to seven days for clearance.
+
+We also run an independent read-only monitor that checks live Stripe charges...
+
+...against our database to catch dropped refund webhooks before month-end.
+
+You eliminate 95 percent of the manual drudgery...
+
+...while making your financial controls tighter than a person in a browser.

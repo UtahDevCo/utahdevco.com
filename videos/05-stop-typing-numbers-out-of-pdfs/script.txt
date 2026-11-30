@@ -1,0 +1,29 @@
+Count how many hours your office burns every week opening PDFs...
+
+...on one monitor and typing those numbers into another system.
+
+Invoices, purchase orders, bills of lading, tax forms.
+
+It is slow, mind-numbing, and guaranteed to produce typos.
+
+We built a document pipeline for Topos...
+
+...that ingests notoriously messy Schedule K-1 tax PDFs.
+
+It runs OCR and multi-model AI extraction...
+
+...followed by an automated judge gate that flags anything uncertain...
+
+...instead of letting the model guess.
+
+Humans never type a form from scratch anymore.
+
+They work an exception review queue built right into their workflow.
+
+Nobody pastes a PDF into ChatGPT.
+
+They review flagged fields in twenty minutes instead of typing for ten hours.
+
+Book a free AI audit at utahdevco.com...
+
+...and we'll look at the exact documents eating up your team's week.

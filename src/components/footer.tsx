@@ -26,7 +26,7 @@ export function Footer() {
         </Link>
 
         <nav aria-label='Footer navigation' className='flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium'>
-          <Link href='/how-it-works'>50% Savings Model</Link>
+          <Link href='/how-it-works'>Free AI Audit</Link>
           <Link href='/industries/home-services'>Home Services</Link>
           <Link href='/industries/wholesale-distribution'>Wholesale &amp; Distribution</Link>
           <Link href='/guides'>Guides</Link>

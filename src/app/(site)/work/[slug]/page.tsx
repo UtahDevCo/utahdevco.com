@@ -113,16 +113,16 @@ export default async function WorkCaseStudyPage({ params }: WorkPageProps) {
 
         <section className='flex flex-col sm:flex-row items-center justify-between gap-4 p-6 rounded-md bg-secondary text-secondary-foreground'>
           <div className='flex flex-col gap-1'>
-            <h2 className='text-xl font-bold'>Have a manual workflow slowing your team down?</h2>
+            <h2 className='text-xl font-bold'>Want to integrate AI into your existing tools?</h2>
             <p className='text-sm text-neutral-300'>
-              Start with our $0-down Workflow &amp; ROI Audit and pay only 50% of verified Year-1 savings.
+              Start with a free AI audit and get a concrete roadmap tailored to your team&apos;s software stack.
             </p>
           </div>
           <div className='flex gap-3 shrink-0'>
             <ContactDrawer
               trigger={
                 <Button className='cursor-pointer bg-white text-black hover:bg-neutral-200' type='button'>
-                  Request Audit
+                  Request Free AI Audit
                 </Button>
               }
             />
