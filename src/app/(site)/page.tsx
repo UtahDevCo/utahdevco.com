@@ -30,7 +30,6 @@ export default function Home() {
       <Header />
       <FirstHero />
       <AuditOverview />
-      <IndustryTracks />
       <Heroes />
       <CTA />
       <Portfolio />
@@ -42,9 +41,6 @@ export default function Home() {
 function FirstHero() {
   return (
     <section className='flex flex-col items-center justify-center gap-6 pt-6 sm:pt-10 pb-6 px-4 w-full max-w-4xl text-center'>
-      <p className='text-xs sm:text-sm font-bold uppercase tracking-widest text-neutral-600'>
-        Draper and Salt Lake City, Utah. Practical AI integration and custom software.
-      </p>
       <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold border-2 border-primary-foreground rounded-xs py-3 px-4 leading-tight'>
         Put AI inside the software your team already uses.
         <br />
@@ -76,8 +72,8 @@ function AuditOverview() {
         <div className='flex flex-col gap-2'>
           <h2 className='text-2xl sm:text-3xl font-bold'>How the free AI audit works</h2>
           <p className='text-sm sm:text-base text-neutral-700'>
-            Handing out ChatGPT logins rarely sticks. Real AI adoption happens when LLMs connect directly to the tools
-            and data your staff already open every morning.
+            Real AI adoption happens when LLMs connect directly to the tools and data your staff already open every
+            morning.
           </p>
         </div>
 
@@ -118,53 +114,6 @@ function AuditOverview() {
             Read what is included in the audit
           </Link>
         </div>
-      </div>
-    </section>
-  );
-}
-
-function IndustryTracks() {
-  return (
-    <section className='w-full px-4 sm:px-6 max-w-5xl flex flex-col gap-5'>
-      <div className='flex flex-col gap-1'>
-        <h2 className='text-2xl sm:text-3xl font-bold'>Built for established Utah businesses</h2>
-        <p className='text-sm sm:text-base text-neutral-700'>
-          We work across Utah operations teams, with deep playbooks in home services and wholesale distribution.
-        </p>
-      </div>
-
-      <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
-        <article className='flex flex-col justify-between gap-4 p-6 rounded-md border-2 border-neutral-900 bg-white'>
-          <div className='flex flex-col gap-2'>
-            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>
-              HVAC, Plumbing, Electrical, Roofing
-            </span>
-            <h3 className='text-xl sm:text-2xl font-bold'>Home services AI and back-office automation</h3>
-            <p className='text-sm sm:text-base text-neutral-700'>
-              Stop double-entering data between ServiceTitan or Jobber and QuickBooks, extract supplier PDFs
-              automatically, and cut manual dispatch and estimate follow-up.
-            </p>
-          </div>
-          <Link className='font-bold text-sm sm:text-base' href='/industries/home-services'>
-            See home services AI workflows
-          </Link>
-        </article>
-
-        <article className='flex flex-col justify-between gap-4 p-6 rounded-md border-2 border-neutral-900 bg-white'>
-          <div className='flex flex-col gap-2'>
-            <span className='text-xs font-bold uppercase tracking-wider text-neutral-500'>
-              Wholesale, Distribution, Light Manufacturing
-            </span>
-            <h3 className='text-xl sm:text-2xl font-bold'>Wholesale and distribution AI workflows</h3>
-            <p className='text-sm sm:text-base text-neutral-700'>
-              Stop paying office staff to re-key PDF purchase orders, bills of lading, and vendor invoices. We connect
-              LLMs, your ERP, QuickBooks, and spreadsheets into one auditable pipeline.
-            </p>
-          </div>
-          <Link className='font-bold text-sm sm:text-base' href='/industries/wholesale-distribution'>
-            See wholesale and distribution workflows
-          </Link>
-        </article>
       </div>
     </section>
   );
