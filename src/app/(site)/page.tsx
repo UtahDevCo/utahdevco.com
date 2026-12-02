@@ -56,7 +56,7 @@ function FirstHero() {
           </a>
         </Button>
         <Button asChild className='w-56 md:text-base md:py-6 no-underline' variant='outline'>
-          <Link href='/how-it-works'>See how the audit works</Link>
+          <Link href='/ai-readiness'>Take the 2-min AI quiz</Link>
         </Button>
       </div>
     </section>

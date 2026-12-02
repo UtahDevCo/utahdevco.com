@@ -8,6 +8,9 @@ export function Header() {
         <Image alt='UtahDevCo Logo' height={30} src='/images/logos/udc-background-logo.png' width={192} />
       </Link>
       <nav aria-label='Primary navigation' className='flex flex-wrap items-center justify-center md:justify-end gap-x-5 gap-y-2 text-xs sm:text-sm font-medium'>
+        <Link className='no-underline hover:underline' href='/ai-readiness'>
+          AI Quiz
+        </Link>
         <Link className='no-underline hover:underline' href='/how-it-works'>
           How It Works
         </Link>
