@@ -13,6 +13,27 @@ export const metadata: Metadata = {
 
 const guides = [
   {
+    slug: 'beyond-chatgpt-logins',
+    tag: 'Integrated Workforce AI',
+    title: 'Moving beyond ChatGPT logins to integrated workforce AI',
+    summary:
+      'Why standalone ChatGPT seats stall after two weeks, and how wiring LLMs directly into your live database and daily software drives real adoption.',
+  },
+  {
+    slug: 'free-ai-audit-utah',
+    tag: 'Utah AI Audits',
+    title: 'What a free AI audit actually looks like for a Utah business',
+    summary:
+      'A step-by-step look at our 3 to 5 day Wasatch Front workflow audit covering QuickBooks, ServiceTitan, ERPs, spreadsheets, and vendor portals.',
+  },
+  {
+    slug: 'vibe-coded-ai-vs-production-engineering',
+    tag: 'Production Guardrails',
+    title: 'Why vibe-coded AI software breaks accounting and payouts',
+    summary:
+      'The five engineering guardrails we enforce on every financial path: integer cents, zero balance caching, append-only audit logs, dry-run locks, and human release.',
+  },
+  {
     slug: 'automating-bank-portals-without-apis',
     tag: 'Banking & Legacy Portals',
     title: 'Automating ACH batches and bank portals that have no API',

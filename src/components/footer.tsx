@@ -28,6 +28,9 @@ export function Footer() {
         <nav aria-label='Footer navigation' className='flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium'>
           <Link href='/ai-readiness'>AI Readiness Quiz</Link>
           <Link href='/how-it-works'>Free AI Audit</Link>
+          <Link href='/integrations/quickbooks-ai'>QuickBooks AI</Link>
+          <Link href='/integrations/servicetitan-ai'>ServiceTitan AI</Link>
+          <Link href='/integrations/netsuite-erp-pdf-ai'>ERP PDF AI</Link>
           <Link href='/industries/home-services'>Home Services</Link>
           <Link href='/industries/wholesale-distribution'>Wholesale &amp; Distribution</Link>
           <Link href='/guides'>Guides</Link>
