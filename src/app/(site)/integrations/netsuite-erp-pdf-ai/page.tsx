@@ -62,34 +62,34 @@ export default function NetsuiteErpPdfAiPage() {
         </header>
 
         <section className='flex flex-col gap-4'>
-          <h2 className='text-2xl font-bold'>How our production PDF pipeline works</h2>
+          <h2 className='text-2xl font-bold'>How our PDF pipeline works</h2>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
-              Automatic intake from email or folders: watch order and AP inboxes continuously so PDFs, spreadsheets,
-              and scanned packing slips enter the pipeline the moment they arrive.
+              Watch your order and AP inboxes continuously so emailed PDFs, spreadsheets, and scanned packing slips
+              enter the pipeline as soon as they arrive.
             </li>
             <li>
-              OCR plus multi-model LLM extraction: parse SKUs, quantities, unit prices, ship-to addresses, and tax
-              lines even when every vendor uses a different layout.
+              Run OCR and multi-model LLM extraction to pull SKUs, quantities, unit prices, and ship-to addresses even
+              when every vendor uses a different layout.
             </li>
             <li>
-              Automated judge gate and exception queue: validate extracted totals and line items against your ERP
-              catalog and open POs, flagging only discrepancies or low-confidence fields for a human clerk.
+              Validate extracted totals and line items against your ERP catalog and open POs, sending only mismatches
+              or low-confidence fields to a human clerk.
             </li>
             <li>
-              Clean ERP and QuickBooks sync: push approved orders, receipts, and matched AP bills directly into
-              NetSuite, Fishbowl, Acumatica, or QuickBooks with a complete audit trail.
+              Push approved orders, receipts, and matched AP bills directly into NetSuite, Fishbowl, Acumatica, or
+              QuickBooks with a full audit trail.
             </li>
           </ul>
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>Built on real high-stakes document engineering</h2>
+          <h2 className='text-2xl font-bold'>Built from production document pipelines</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
-            For Topos, we engineered a document ingestion pipeline for notoriously messy Schedule K-1 tax PDFs using
-            OCR, multi-model adversarial extraction, an automated judge gate, and a human review queue, backed by a
-            deterministic calculation engine that checks cash conservation on every step. That exact same architecture
-            handles distributor POs, BOLs, and 3-way AP matching cleanly.
+            For Topos, we built a document pipeline that ingests messy Schedule K-1 tax PDFs using OCR, multi-model
+            adversarial extraction, an automated judge gate, and a human review queue, backed by a deterministic
+            calculation engine that checks cash conservation on every step. The same architecture handles distributor
+            POs, BOLs, and 3-way AP matching.
           </p>
         </section>
 

@@ -18,19 +18,19 @@ export const metadata: Metadata = {
 
 const faqs: FaqItem[] = [
   {
-    question: 'Why do most companies fail to get ROI from team ChatGPT subscriptions?',
+    question: 'Why do most companies see low ROI from team ChatGPT subscriptions?',
     answer:
-      'Standalone chat tabs force employees to copy company data out of their real software, paste it into a prompt, verify the answer, and copy it back. Within two weeks, busy staff revert to their old habits because the chat tab adds friction instead of removing it.',
+      'Standalone chat tabs force employees to copy data out of their real software, paste it into a prompt, check the answer, and copy it back. Within two weeks, busy staff drop the chat tab because it adds extra steps to their day.',
   },
   {
-    question: 'What does integrated workforce AI actually look like day to day?',
+    question: 'What does integrated workforce AI look like day to day?',
     answer:
-      'Staff never open a blank prompt box. AI runs inside the workflows they already use: emailed PDFs arrive pre-extracted in an exception review queue, support tools draft answers grounded in your live customer database, and reconciliation jobs flag mismatches before month-end.',
+      'Staff never open a blank prompt box. Emailed PDFs arrive pre-extracted in an exception review queue, support tools draft replies grounded in your live customer database, and reconciliation jobs flag mismatches before month-end.',
   },
   {
     question: 'How do we keep sensitive company data safe when wiring LLMs into our tools?',
     answer:
-      'We connect through enterprise API endpoints with zero-data-retention settings, enforce role-based access controls so LLMs only read data the user is authorized to see, and keep humans on the approval button for any financial action.',
+      'We connect through enterprise API endpoints with zero-data-retention settings, enforce role-based access controls so LLMs only read data the user is allowed to see, and keep humans on the approval button for any financial action.',
   },
 ];
 
@@ -56,8 +56,7 @@ export default function BeyondChatGptLoginsPage() {
           <p className='text-base sm:text-lg text-neutral-800'>
             Most businesses try to adopt AI by buying everyone a ChatGPT login and running a one-hour prompt workshop.
             Two weeks later, half the team stopped opening it and the other half is pasting sensitive spreadsheets into
-            a browser tab. Real AI ROI happens when LLMs are wired straight into the software your team already uses
-            every morning.
+            a browser tab. AI pays off when LLMs connect directly to the software your team opens every morning.
           </p>
         </header>
 
@@ -112,24 +111,24 @@ export default function BeyondChatGptLoginsPage() {
           <h2 className='text-2xl font-bold'>What integrated AI looks like in production</h2>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
-              Database-connected AI support for{' '}
+              For{' '}
               <Link className='font-bold' href='/work/wiley'>
                 Wiley
               </Link>
-              : we retired HelpScout by building a native help center on their existing Firestore database with Gemini
-              embeddings so answers stay grounded in real documentation and live account context.
+              , we retired HelpScout by building a native help center on their existing Firestore database with Gemini
+              embeddings so answers stay grounded in their documentation and live customer accounts.
             </li>
             <li>
-              Document exception queues for Topos: instead of staff pasting Schedule K-1 PDFs into a chatbot, OCR and
-              multi-model extraction parse every form and route only uncertain fields to a fast human review queue.
+              For Topos, OCR and multi-model extraction parse messy Schedule K-1 PDFs and route only uncertain fields
+              to a human review queue.
             </li>
             <li>
-              No-API portal workers for{' '}
+              For{' '}
               <Link className='font-bold' href='/work/trikin-capital'>
                 Trikin Capital
               </Link>
-              : a hosted Playwright bot drafts ACH batches and syncs statuses straight back to the internal ledger
-              while an executive retains final click-to-approve control.
+              , a hosted Playwright bot drafts ACH batches in a banking partner portal and writes statuses back to the
+              internal ledger while an executive keeps final click-to-approve control.
             </li>
           </ul>
         </section>

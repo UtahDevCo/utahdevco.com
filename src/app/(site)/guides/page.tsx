@@ -22,7 +22,7 @@ const guides = [
   {
     slug: 'free-ai-audit-utah',
     tag: 'Utah AI Audits',
-    title: 'What a free AI audit actually looks like for a Utah business',
+    title: 'What a free AI audit looks like for a Utah business',
     summary:
       'A step-by-step look at our 3 to 5 day Wasatch Front workflow audit covering QuickBooks, ServiceTitan, ERPs, spreadsheets, and vendor portals.',
   },
@@ -70,8 +70,7 @@ export default function GuidesIndexPage() {
             How UtahDevCo automates real back-office bottlenecks
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            Every guide below comes from production software we actually built and run for clients, not hypothetical
-            demos.
+            Every guide below comes from production software we built and run for clients.
           </p>
         </header>
 

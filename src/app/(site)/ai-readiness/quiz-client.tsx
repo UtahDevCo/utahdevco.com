@@ -132,11 +132,11 @@ function evaluateAnswers(answers: Answers): Evaluation {
   if (score >= 30 && score < 55) {
     stageLabel = 'Stage 2: Chat-Tab AI';
     stageSummary =
-      'Buying standalone ChatGPT or Claude logins is a normal first step, and most companies stall right here. Real productivity gains start when AI connects directly to your accounting, CRM, ERP, and documents instead of living in a separate browser tab.';
+      'Buying standalone ChatGPT or Claude logins is a common first step, and most companies stall here. Productivity jumps when AI connects directly to your accounting, CRM, ERP, and documents inside the screens staff already open.';
   } else if (score >= 55 && score < 80) {
     stageLabel = 'Stage 3: Partial Automation';
     stageSummary =
-      'You have started connecting tools with scripts or off-the-shelf connectors, yet manual exceptions and disconnected portals still eat up staff hours. Tightening those gaps with senior-engineered LLM pipelines will unlock the next tier of leverage.';
+      'You have started connecting tools with scripts or off-the-shelf connectors, yet manual exceptions and disconnected portals still eat up staff hours. Closing those gaps with senior-engineered LLM pipelines will recover that time cleanly.';
   } else if (score >= 80) {
     stageLabel = 'Stage 4: Integrated Workforce AI';
     stageSummary =
@@ -162,6 +162,8 @@ function evaluateAnswers(answers: Answers): Evaluation {
     recommendations.push({
       title: 'Replace manual PDF typing with an exception review queue',
       body: 'Use OCR and multi-model LLM extraction with an automated confidence check. Your staff stops typing forms from scratch and only reviews the few fields the system flags.',
+      guideHref: '/integrations/netsuite-erp-pdf-ai',
+      guideLabel: 'See how our ERP PDF pipeline works',
     });
   } else if (answers.bottleneck === 'no-api-portals') {
     recommendations.push({

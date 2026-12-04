@@ -53,47 +53,48 @@ export default function QuickBooksAiPage() {
             QuickBooks AI integration and back-office automation in Utah
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            QuickBooks is great at accounting, and terrible as a copy-paste destination. UtahDevCo connects LLMs,
-            document pipelines, and custom reconciliation tools directly to QuickBooks Online and Desktop so your
-            finance team stops re-keying PDFs, invoices, and spreadsheet tabs every week.
+            QuickBooks handles accounting well, but finance teams still lose hours every week copying PDF bills,
+            invoices, and spreadsheet totals into it by hand. UtahDevCo connects LLMs and custom sync pipelines
+            directly to QuickBooks Online and Desktop so your staff reviews exceptions instead of re-keying data.
           </p>
         </header>
 
         <section className='flex flex-col gap-4'>
-          <h2 className='text-2xl font-bold'>High-impact QuickBooks workflows we automate</h2>
+          <h2 className='text-2xl font-bold'>QuickBooks workflows we automate</h2>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
-              Vendor PDF invoice and PO entry: extract line items, SKUs, and totals from emailed PDFs, validate them
-              against open purchase orders, and route only exceptions for review before syncing to QuickBooks.
+              Extract line items and totals from emailed vendor PDFs, check them against open purchase orders, and send
+              only mismatches for review before posting to QuickBooks.
             </li>
             <li>
-              Field-service and ERP sync: reconcile ServiceTitan, Jobber, NetSuite, or Fishbowl jobs, invoices, and
-              credit memos with QuickBooks automatically instead of exporting CSVs every Friday.
+              Sync jobs, invoices, and credit memos from ServiceTitan, Jobber, NetSuite, or Fishbowl into QuickBooks
+              automatically so nobody exports CSVs every Friday.
             </li>
             <li>
-              Commission, spiff, and multi-party payout calculation: replace fragile payroll spreadsheets with
-              auditable calculation rules and live payment drift checks.
+              Replace commission and payout spreadsheets with deterministic calculation rules and automated payment
+              drift checks.
             </li>
             <li>
-              Bank and vendor portal drafting: wrap portals that lack APIs in guarded Playwright workers that draft
-              batches and sync tracking IDs back to your ledger while a human clicks final approve.
+              Wrap bank or vendor portals that have no API in guarded Playwright workers that draft batches and write
+              tracking IDs back to your ledger while a human clicks approve.
             </li>
           </ul>
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>Financial precision built by senior engineers</h2>
+          <h2 className='text-2xl font-bold'>Built for accounting accuracy</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
-            Accounting data has zero room for AI guesswork. On{' '}
+            On{' '}
             <Link className='font-bold' href='/work/trikin-capital'>
               Trikin Capital
             </Link>
-            , we enforced integer-cent math, dual approvals, and append-only audit logs directly in code. On{' '}
+            , we stored every dollar amount in integer cents, enforced dual approvals, and locked audit tables to
+            append-only. On{' '}
             <Link className='font-bold' href='/work/therapyanimalhub-com'>
               Therapy Animal Hub
             </Link>
-            , we built dry-run-by-default payout runners with database locks and an independent Stripe drift monitor
-            that catches dropped refund webhooks before month-end close.
+            , our payout runner defaults to dry-run mode, uses database locks to block double-pays, and pairs with a
+            read-only Stripe monitor that catches dropped refund webhooks before month-end close.
           </p>
         </section>
 

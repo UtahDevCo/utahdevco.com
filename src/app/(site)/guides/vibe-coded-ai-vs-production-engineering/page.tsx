@@ -54,9 +54,9 @@ export default function VibeCodedAiGuardrailsPage() {
             Why vibe-coded AI software breaks accounting and payouts
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            AI coding agents can spin up a working internal app in a weekend. If nobody senior reviews the code, it
-            will blow up your accounting on Tuesday. Here are the concrete production guardrails UtahDevCo enforces on
-            every client system so you get AI speed without silent financial landmines.
+            AI coding agents can spin up a working internal app in a weekend. If nobody senior reviews the code, it can
+            break your accounting on Tuesday. UtahDevCo enforces five guardrails on every financial system we ship so
+            you get fast builds without broken books or duplicate payouts.
           </p>
         </header>
 
@@ -64,31 +64,31 @@ export default function VibeCodedAiGuardrailsPage() {
           <h2 className='text-2xl font-bold'>Five guardrails we enforce on every money path</h2>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
-              Integer cents, never floating-point math: binary floats drift under addition and drop pennies. On{' '}
+              Store dollar amounts as integer cents and rates as integer basis points. Binary floating-point math
+              drifts under addition and drops pennies, so on{' '}
               <Link className='font-bold' href='/work/trikin-capital'>
                 Trikin Capital
-              </Link>
-              , every monetary value is stored as integer cents and every rate as integer basis points.
+              </Link>{' '}
+              floating-point money columns are banned in the schema.
             </li>
             <li>
-              Zero caching on balances and exposure limits: a stale cache can let an underwriting or approval check
-              pass when a limit has already been hit. We explicitly forbid response caching on financial paths.
+              Forbid response caching on balances and exposure limits. A stale cached balance lets an approval check
+              pass after a spending limit has already been hit.
             </li>
             <li>
-              Append-only audit and evidence tables: approvals, signatures, verifications, and purchase confirmations
-              are strictly insert-only so historical records can never be silently overwritten.
+              Keep approvals, signatures, verifications, and purchase confirmations in append-only tables so historical
+              records can never be silently overwritten.
             </li>
             <li>
-              Dry-run defaults and distributed locks: on{' '}
+              Default payout runners to dry-run mode and require a timed database lock before any transfer fires. On{' '}
               <Link className='font-bold' href='/work/therapyanimalhub-com'>
                 Therapy Animal Hub
               </Link>
-              , payout runners default to dry-run mode, acquire a timed database lock so a retry can never double-pay,
-              and pair with an independent read-only Stripe drift monitor.
+              , we also run a separate read-only Stripe drift monitor to catch dropped refund webhooks.
             </li>
             <li>
-              Human-in-the-loop release: automation drafts the ACH batch, invoice match, or payout schedule; an
-              authorized human clicks final approve.
+              Let automation draft the ACH batch, invoice match, or payout schedule, while an authorized human clicks
+              final approve.
             </li>
           </ul>
         </section>

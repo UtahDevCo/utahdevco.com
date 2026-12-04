@@ -23,9 +23,9 @@ const faqs: FaqItem[] = [
       'No. ServiceTitan and Jobber stay your core dispatch and field-service platforms. We build the custom AI and automation layer that connects them cleanly to QuickBooks, supplier invoices, job-costing reports, and payroll spreadsheets.',
   },
   {
-    question: 'What kind of AI workflows actually help an HVAC or plumbing office?',
+    question: 'Which AI workflows save the most time in an HVAC or plumbing office?',
     answer:
-      'The biggest time savers are automated PDF supplier-invoice matching against truck and job POs, daily ServiceTitan-to-QuickBooks discrepancy checks, auditable technician commission and spiff calculations, and automated follow-up on unsold estimates.',
+      'Matching emailed supplier PDF invoices against truck and job POs, running daily ServiceTitan-to-QuickBooks discrepancy checks, calculating technician commissions and spiffs in code, and automating follow-up on unsold estimates.',
   },
   {
     question: 'How long does it take to connect ServiceTitan and QuickBooks workflows?',
@@ -54,9 +54,9 @@ export default function ServiceTitanAiPage() {
             ServiceTitan and Jobber AI integration with QuickBooks in Utah
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
-            Field-service platforms run the trucks, yet office managers still spend 15 to 25 hours a week reconciling
-            jobs with QuickBooks, matching supplier PDFs, and fixing commission spreadsheets. UtahDevCo builds custom
-            AI and automation workflows in Draper and Salt Lake City that glue your stack together cleanly.
+            Office managers at ServiceTitan and Jobber shops often spend 15 to 25 hours a week reconciling jobs with
+            QuickBooks, matching supplier PDFs, and fixing commission spreadsheets. Our team in Draper and Salt Lake
+            City builds custom AI and automation layers that connect those tools directly.
           </p>
         </header>
 
@@ -64,37 +64,38 @@ export default function ServiceTitanAiPage() {
           <h2 className='text-2xl font-bold'>Where we connect AI into your field-service stack</h2>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>
-              Automated ServiceTitan or Jobber to QuickBooks reconciliation: catch missing invoices, tax mismatches,
-              and unbilled parts automatically before they pile up at month-end.
+              Reconcile ServiceTitan or Jobber against QuickBooks daily so missing invoices, tax mismatches, and
+              unbilled parts show up right away instead of at month-end.
             </li>
             <li>
-              Supplier PDF invoice and PO matching: extract parts lists and prices from emailed supplier invoices,
-              match them against open job POs, and flag margin leaks immediately.
+              Pull parts lists and prices out of emailed supplier PDFs, match them to open job POs, and flag margin
+              leaks automatically.
             </li>
             <li>
-              Technician payroll, spiffs, and job-margin automation: replace error-prone commission tabs with
-              deterministic calculation code your ops manager can audit in seconds.
+              Replace commission and spiff spreadsheets with auditable calculation code your ops manager can check in
+              seconds.
             </li>
             <li>
-              Warranty and vendor portal automation: wrap supplier or manufacturer warranty portals that have no API so
-              your CSRs stop re-typing serial numbers and job details by hand.
+              Automate supplier and manufacturer warranty portals that have no API so CSRs stop re-typing serial
+              numbers and job details by hand.
             </li>
           </ul>
         </section>
 
         <section className='flex flex-col gap-3'>
-          <h2 className='text-2xl font-bold'>Proven multi-vendor orchestration</h2>
+          <h2 className='text-2xl font-bold'>Connecting multiple vendor systems</h2>
           <p className='text-sm sm:text-base text-neutral-700 leading-relaxed'>
-            Connecting four stubborn vendor systems into one clean operator workflow is our core specialty. For{' '}
+            For{' '}
             <Link className='font-bold' href='/work/wiley'>
               Wiley
             </Link>
-            , we orchestrated four separate telecom, carrier, hardware provisioning, and billing backends behind one
-            simple dashboard. For{' '}
+            , we wrapped four separate telecom, carrier, hardware provisioning, and billing backends behind one
+            operator dashboard. For{' '}
             <Link className='font-bold' href='/work/therapyanimalhub-com'>
               Therapy Animal Hub
             </Link>
-            , we tied intake, live document generation, Stripe payouts, and Twilio SMS into a single provider queue.
+            , we combined intake, live document generation, Stripe payouts, and Twilio SMS into a single provider
+            queue.
           </p>
         </section>
 

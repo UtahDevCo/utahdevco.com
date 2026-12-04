@@ -35,7 +35,7 @@ export default function AiReadinessPage() {
           <p className='text-xs font-bold uppercase tracking-widest text-neutral-500'>
             UtahDevCo · 2-Minute Assessment
           </p>
-          <h1 className='text-3xl sm:text-4xl font-bold leading-tight'>How well is your team actually using AI?</h1>
+          <h1 className='text-3xl sm:text-4xl font-bold leading-tight'>How well is your team using AI?</h1>
           <p className='text-sm sm:text-base text-neutral-700'>
             Answer 6 quick questions about your software stack and daily workflows. You will get your AI readiness score
             immediately, along with specific places where LLMs can plug directly into your existing tools.

@@ -70,8 +70,7 @@ function AuditOverview() {
         <div className='flex flex-col gap-2'>
           <h2 className='text-2xl sm:text-3xl font-bold'>How the free AI audit works</h2>
           <p className='text-sm sm:text-base text-neutral-700'>
-            Real AI adoption happens when LLMs connect directly to the tools and data your staff already open every
-            morning.
+            AI pays off when LLMs connect directly to the tools and data your staff open every morning.
           </p>
         </div>
 
@@ -99,7 +98,7 @@ function AuditOverview() {
             <h3 className='text-lg font-bold'>Build and team rollout</h3>
             <p className='text-sm text-neutral-700'>
               Senior engineers build the integrations, internal tools, and document pipelines, then roll them out
-              directly with your staff so adoption actually sticks.
+              directly with your staff.
             </p>
           </div>
         </div>

@@ -23,9 +23,9 @@ const faqs: FaqItem[] = [
       'Yes, the audit is $0 with zero obligation. We run it because showing you the exact bottlenecks inside your QuickBooks, ServiceTitan, ERP, or CRM stack is the fastest way to earn your trust. If you want us to build the integrations afterward, we send a tailored proposal. If you want to hand the roadmap to an internal developer, you keep it for free.',
   },
   {
-    question: 'Who actually conducts the audit?',
+    question: 'Who conducts the audit?',
     answer:
-      'Chris Esplin and senior principal engineers in Draper, Utah, never junior account managers reading off a slide deck. We inspect real screens, real spreadsheets, and real API docs so every recommendation is technically sound.',
+      'Chris Esplin and senior principal engineers in Draper, Utah. We inspect your live software screens, spreadsheets, and vendor API docs so every recommendation is grounded in how your business runs.',
   },
   {
     question: 'Do you meet onsite along the Wasatch Front?',
@@ -51,7 +51,7 @@ export default function FreeAiAuditUtahPage() {
             Wasatch Front · Salt Lake City, Draper, Lehi, Provo, Ogden
           </p>
           <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
-            What a free AI audit actually looks like for a Utah business
+            What a free AI audit looks like for a Utah business
           </h1>
           <p className='text-base sm:text-lg text-neutral-800'>
             Before you buy another SaaS subscription or hire a full-time engineer, UtahDevCo spends 3 to 5 business

@@ -53,7 +53,7 @@ export default function HowItWorksPage() {
       <article className='w-full max-w-4xl px-4 sm:px-6 flex flex-col gap-10'>
         <header className='flex flex-col gap-4 border-b border-neutral-200 pb-6'>
           <p className='text-xs font-bold uppercase tracking-widest text-neutral-500'>
-            Free AI Audits for Utah Businesses. Updated November 2026.
+            Free AI Audits for Utah Businesses. Updated December 2026.
           </p>
           <h1 className='text-3xl sm:text-4xl md:text-5xl font-bold leading-tight'>
             Start with a free AI audit. Integrate LLMs into the tools your team already uses.
@@ -117,7 +117,7 @@ export default function HowItWorksPage() {
           </p>
           <ul className='list-disc pl-6 flex flex-col gap-2 text-sm sm:text-base text-neutral-800'>
             <li>Teams spending 15+ hours a week copying data between software tools, PDFs, emails, and spreadsheets.</li>
-            <li>Owners and operations leads who want their staff using AI inside real workflows rather than isolated chat tabs.</li>
+            <li>Owners and operations leads who want their staff using AI inside their daily tools.</li>
             <li>Companies running on QuickBooks, ServiceTitan, Jobber, NetSuite, CRMs, or legacy vendor portals.</li>
           </ul>
           <p className='text-sm text-neutral-700'>
