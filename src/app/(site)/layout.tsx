@@ -1,12 +1,22 @@
 import clsx from 'clsx';
 import type { Metadata } from 'next';
-import { Chivo } from 'next/font/google';
+import { Inter, Outfit } from 'next/font/google';
 
 import { JsonLd, organizationSchema } from '@/components/json-ld';
 
 import './globals.css';
 
-const chivo = Chivo({ subsets: ['latin'], weight: ['400', '500', '700'] });
+const outfit = Outfit({
+  subsets: ['latin'],
+  weight: ['500', '600', '700', '800'],
+  variable: '--font-outfit',
+});
+
+const inter = Inter({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-inter',
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.utahdevco.com'),
@@ -39,12 +49,14 @@ type RootLayoutProps = Readonly<{
 
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
-    <html className='hidden-scroll' lang='en'>
+    <html className={clsx('hidden-scroll', outfit.variable, inter.variable)} lang='en'>
       <head>
         <meta content='width=device-width, initial-scale=1.0' name='viewport' />
         <JsonLd data={organizationSchema} />
       </head>
-      <body className={clsx(chivo.className, 'flex flex-col items-center overflow-x-hidden')}>{children}</body>
+      <body className='font-sans bg-[#FBF1DE] text-[#1d1b26] flex flex-col items-center overflow-x-hidden antialiased'>
+        {children}
+      </body>
     </html>
   );
 }

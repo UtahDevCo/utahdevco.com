@@ -5,7 +5,9 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 
-const PLATFORM_LINKS = [
+import { CONSTANTS } from '../../constants';
+
+const INTEGRATION_LINKS = [
   {
     href: '/integrations/quickbooks-ai',
     title: 'QuickBooks AI',
@@ -28,7 +30,7 @@ const PLATFORM_LINKS = [
   },
 ];
 
-const BUSINESS_LINKS = [
+const INDUSTRY_LINKS = [
   {
     href: '/industries/home-services',
     title: 'Home Services',
@@ -45,28 +47,30 @@ const BUSINESS_LINKS = [
     subtitle: 'Integrated workforce AI',
   },
   {
-    href: '/guides/free-ai-audit-utah',
-    title: 'Free Utah AI Audit',
-    subtitle: '3 to 5 day stack walkthrough',
+    href: '/utah-custom-software-comparison',
+    title: 'In-House vs Agency vs UtahDevCo',
+    subtitle: 'Side-by-side comparison',
   },
 ];
 
+type OpenMenu = 'integrations' | 'industries' | null;
+
 export function Header() {
-  const [open, setOpen] = useState(false);
-  const menuRef = useRef<HTMLDivElement>(null);
+  const [openMenu, setOpenMenu] = useState<OpenMenu>(null);
+  const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!open) return;
+    if (!openMenu) return;
 
     function handleClickOutside(event: MouseEvent) {
-      if (menuRef.current && !menuRef.current.contains(event.target as Node)) {
-        setOpen(false);
+      if (navRef.current && !navRef.current.contains(event.target as Node)) {
+        setOpenMenu(null);
       }
     }
 
     function handleKeyDown(event: KeyboardEvent) {
       if (event.key === 'Escape') {
-        setOpen(false);
+        setOpenMenu(null);
       }
     }
 
@@ -76,85 +80,122 @@ export function Header() {
       document.removeEventListener('mousedown', handleClickOutside);
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [open]);
+  }, [openMenu]);
 
   return (
-    <header className='relative z-40 flex flex-col md:flex-row items-center justify-between gap-3 py-3 px-4 sm:px-6 bg-secondary text-secondary-foreground w-full'>
-      <Link className='no-underline shrink-0' href='/'>
-        <Image alt='UtahDevCo Logo' height={30} src='/images/logos/udc-background-logo.png' width={192} />
-      </Link>
-      <nav
-        aria-label='Primary navigation'
-        className='flex flex-wrap items-center justify-center md:justify-end gap-x-5 gap-y-2 text-xs sm:text-sm font-medium'
+    <header className='relative z-40 w-full bg-black text-[#FBE7C6]'>
+      <div
+        className='mx-auto flex max-w-[1180px] flex-wrap items-center gap-x-7 gap-y-3 px-6 py-3.5'
+        ref={navRef}
       >
-        <Link className='no-underline hover:underline' href='/ai-readiness'>
-          AI Quiz
+        <Link className='shrink-0 no-underline' href='/'>
+          <Image
+            alt='UtahDevCo'
+            className='block'
+            height={30}
+            priority
+            src='/images/logos/udc-background-logo.png'
+            style={{ width: 'auto', height: '30px' }}
+            width={192}
+          />
         </Link>
 
-        <div className='relative' ref={menuRef}>
-          <button
-            aria-expanded={open}
-            aria-haspopup='true'
-            className='inline-flex items-center gap-1 cursor-pointer hover:underline'
-            onClick={() => setOpen((prev) => !prev)}
-            type='button'
-          >
-            Solutions
-            <ChevronDown className={`h-3.5 w-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
-          </button>
+        <nav
+          aria-label='Main'
+          className='flex flex-1 flex-wrap items-center gap-x-6 gap-y-2 text-[15px] font-medium min-w-[260px]'
+        >
+          <div className='relative'>
+            <button
+              aria-expanded={openMenu === 'integrations'}
+              aria-haspopup='true'
+              className='inline-flex cursor-pointer items-center gap-1 text-[#FBE7C6] transition-colors hover:text-[#3FB8C2]'
+              onClick={() => setOpenMenu((prev) => (prev === 'integrations' ? null : 'integrations'))}
+              type='button'
+            >
+              Integrations
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${openMenu === 'integrations' ? 'rotate-180' : ''}`}
+              />
+            </button>
 
-          {open ? (
-            <div className='fixed sm:absolute left-4 right-4 sm:left-auto sm:right-0 top-24 sm:top-full sm:mt-3 sm:w-[540px] rounded-md border-2 border-neutral-900 bg-white text-neutral-950 shadow-xl p-5 grid grid-cols-1 sm:grid-cols-2 gap-6 z-50'>
-              <div className='flex flex-col gap-3'>
-                <span className='text-[11px] font-bold uppercase tracking-widest text-neutral-500'>By Platform</span>
-                <div className='flex flex-col gap-2.5'>
-                  {PLATFORM_LINKS.map((item) => (
+            {openMenu === 'integrations' ? (
+              <div className='fixed left-4 right-4 top-20 z-50 rounded-2xl border-2 border-[#1d1b26] bg-[#FFF8EC] p-4 text-[#1d1b26] shadow-[6px_6px_0_#1d1b26] sm:absolute sm:left-0 sm:right-auto sm:top-full sm:mt-3 sm:w-[320px]'>
+                <span className='mb-2 block px-2 text-[11px] font-bold uppercase tracking-[0.08em] text-[#0D5F68]'>
+                  By Platform
+                </span>
+                <div className='flex flex-col gap-1'>
+                  {INTEGRATION_LINKS.map((item) => (
                     <Link
-                      className='flex flex-col no-underline rounded-md p-2 -mx-2 hover:bg-neutral-100'
+                      className='flex flex-col rounded-xl px-2.5 py-2 text-[#1d1b26] no-underline transition-colors hover:bg-[#A8DCCB]/50 hover:text-[#1d1b26]'
                       href={item.href}
                       key={item.href}
-                      onClick={() => setOpen(false)}
+                      onClick={() => setOpenMenu(null)}
                     >
-                      <span className='text-sm font-bold text-neutral-950'>{item.title}</span>
-                      <span className='text-xs text-neutral-600'>{item.subtitle}</span>
+                      <span className='font-display text-sm font-bold'>{item.title}</span>
+                      <span className='text-xs text-[#3a3546]'>{item.subtitle}</span>
                     </Link>
                   ))}
                 </div>
               </div>
+            ) : null}
+          </div>
 
-              <div className='flex flex-col gap-3'>
-                <span className='text-[11px] font-bold uppercase tracking-widest text-neutral-500'>By Business</span>
-                <div className='flex flex-col gap-2.5'>
-                  {BUSINESS_LINKS.map((item) => (
+          <div className='relative'>
+            <button
+              aria-expanded={openMenu === 'industries'}
+              aria-haspopup='true'
+              className='inline-flex cursor-pointer items-center gap-1 text-[#FBE7C6] transition-colors hover:text-[#3FB8C2]'
+              onClick={() => setOpenMenu((prev) => (prev === 'industries' ? null : 'industries'))}
+              type='button'
+            >
+              Industries
+              <ChevronDown
+                className={`h-3.5 w-3.5 transition-transform ${openMenu === 'industries' ? 'rotate-180' : ''}`}
+              />
+            </button>
+
+            {openMenu === 'industries' ? (
+              <div className='fixed left-4 right-4 top-20 z-50 rounded-2xl border-2 border-[#1d1b26] bg-[#FFF8EC] p-4 text-[#1d1b26] shadow-[6px_6px_0_#1d1b26] sm:absolute sm:left-0 sm:right-auto sm:top-full sm:mt-3 sm:w-[320px]'>
+                <span className='mb-2 block px-2 text-[11px] font-bold uppercase tracking-[0.08em] text-[#0D5F68]'>
+                  By Business
+                </span>
+                <div className='flex flex-col gap-1'>
+                  {INDUSTRY_LINKS.map((item) => (
                     <Link
-                      className='flex flex-col no-underline rounded-md p-2 -mx-2 hover:bg-neutral-100'
+                      className='flex flex-col rounded-xl px-2.5 py-2 text-[#1d1b26] no-underline transition-colors hover:bg-[#F6CFA0]/60 hover:text-[#1d1b26]'
                       href={item.href}
                       key={item.href}
-                      onClick={() => setOpen(false)}
+                      onClick={() => setOpenMenu(null)}
                     >
-                      <span className='text-sm font-bold text-neutral-950'>{item.title}</span>
-                      <span className='text-xs text-neutral-600'>{item.subtitle}</span>
+                      <span className='font-display text-sm font-bold'>{item.title}</span>
+                      <span className='text-xs text-[#3a3546]'>{item.subtitle}</span>
                     </Link>
                   ))}
                 </div>
               </div>
-            </div>
-          ) : null}
-        </div>
+            ) : null}
+          </div>
 
-        <Link className='no-underline hover:underline' href='/how-it-works'>
-          How It Works
-        </Link>
-        <Link className='no-underline hover:underline' href='/guides'>
-          Guides
-        </Link>
-        <Link className='no-underline hover:underline' href='/utah-custom-software-comparison'>
-          Compare
-        </Link>
-        <Link className='no-underline hover:underline' href='/#portfolio'>
-          Work
-        </Link>
-      </nav>
+          <Link className='text-[#FBE7C6] no-underline transition-colors hover:text-[#3FB8C2]' href='/#proof'>
+            Client results
+          </Link>
+          <Link className='text-[#FBE7C6] no-underline transition-colors hover:text-[#3FB8C2]' href='/how-it-works'>
+            How it works
+          </Link>
+          <Link className='text-[#FBE7C6] no-underline transition-colors hover:text-[#3FB8C2]' href='/guides'>
+            Guides
+          </Link>
+        </nav>
+
+        <a
+          className='udc-btn !min-h-[44px] !border-[#3FB8C2] !px-5 !text-[15px] !shadow-none hover:!translate-none hover:!shadow-none'
+          href={CONSTANTS.META.BOOKING_URL}
+          rel='noopener noreferrer'
+          target='_blank'
+        >
+          Book a free AI audit
+        </a>
+      </div>
     </header>
   );
 }

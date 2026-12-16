@@ -7,52 +7,53 @@ import { CONSTANTS } from '../../constants';
 
 export function Footer() {
   return (
-    <footer className='relative flex flex-col gap-6 px-4 sm:px-6 py-8 w-full border-t border-neutral-200'>
-      <NextImage
-        alt='Topo map'
-        className='pointer-events-none absolute bottom-[-100px] left-[-150px] sm:bottom-[-200px] sm:left-[-250px] lg:bottom-[-300px] lg:left-[-500px] z-[-1]'
-        height={15 * 100}
-        src='/images/graphics/topomap-black-1500x1159.webp'
-        width={15 * 77}
-      />
-      <div className='flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 w-full'>
-        <Link className='no-underline' href='/'>
-          <NextImage
-            alt='UtahDevCo logo'
-            height={80}
-            src='/images/logos/udc-inverse-background-square.png'
-            width={80}
-          />
-        </Link>
+    <footer className='w-full border-t-2 border-[#1d1b26] bg-[#FBF1DE] text-[#1d1b26]'>
+      <div className='mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-6 px-6 py-8 text-sm'>
+        <div className='flex items-center gap-4'>
+          <Link className='shrink-0 no-underline' href='/'>
+            <NextImage
+              alt='UtahDevCo'
+              className='block h-16 w-16 rounded-[10px] border-2 border-[#1d1b26] bg-white'
+              height={64}
+              src='/images/logos/udc-inverse-background-square.png'
+              width={64}
+            />
+          </Link>
+          <div className='flex flex-col gap-0.5 leading-snug'>
+            <span className='font-medium text-[#1d1b26]'>Draper / Salt Lake City, Utah</span>
+            <ContactDrawer
+              trigger={
+                <button
+                  className='w-fit cursor-pointer text-left font-medium text-[#0D5F68] underline underline-offset-3 hover:text-[#1d1b26]'
+                  type='button'
+                >
+                  {CONSTANTS.META.CONTACT_EMAIL}
+                </button>
+              }
+            />
+          </div>
+        </div>
 
-        <nav aria-label='Footer navigation' className='flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium'>
-          <Link href='/ai-readiness'>AI Readiness Quiz</Link>
-          <Link href='/how-it-works'>Free AI Audit</Link>
+        <nav aria-label='Footer navigation' className='flex flex-wrap gap-x-5 gap-y-2 text-xs sm:text-sm font-medium'>
+          <Link href='/ai-readiness'>AI Quiz</Link>
+          <Link href='/how-it-works'>How It Works</Link>
           <Link href='/integrations/quickbooks-ai'>QuickBooks AI</Link>
           <Link href='/integrations/servicetitan-ai'>ServiceTitan AI</Link>
           <Link href='/integrations/netsuite-erp-pdf-ai'>ERP PDF AI</Link>
-          <Link href='/industries/home-services'>Home Services</Link>
-          <Link href='/industries/wholesale-distribution'>Wholesale &amp; Distribution</Link>
           <Link href='/guides'>Guides</Link>
-          <Link href='/utah-custom-software-comparison'>Compare Options</Link>
-          <Link href='/#portfolio'>Portfolio</Link>
+          <Link href='/utah-custom-software-comparison'>Compare</Link>
         </nav>
 
-        <div className='flex flex-col gap-1 text-sm font-medium sm:text-right'>
-          <ContactDrawer
-            trigger={
-              <button className='underline text-left sm:text-right cursor-pointer' type='button'>
-                {CONSTANTS.META.CONTACT_EMAIL}
-              </button>
-            }
-          />
-          <span>Draper / Salt Lake City, Utah</span>
-          <span className='text-xs text-neutral-600'>
-            Founded by{' '}
-            <a href='https://www.chrisesplin.com' rel='noopener noreferrer' target='_blank'>
-              Chris Esplin
-            </a>
-          </span>
+        <div className='text-sm text-[#3a3546]'>
+          Founded by{' '}
+          <a
+            className='font-semibold text-[#0D5F68] hover:text-[#1d1b26]'
+            href='https://www.chrisesplin.com'
+            rel='noopener noreferrer'
+            target='_blank'
+          >
+            Chris Esplin
+          </a>
         </div>
       </div>
     </footer>

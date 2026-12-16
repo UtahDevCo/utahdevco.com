@@ -10,12 +10,12 @@ const buttonVariants = cva(
     variants: {
       variant: {
         default:
-          'bg-neutral-900 text-neutral-50 hover:bg-neutral-900/90 dark:bg-neutral-50 dark:text-neutral-900 dark:hover:bg-neutral-50/90',
+          'bg-[#1d1b26] text-[#FBE7C6] hover:bg-[#1d1b26]/90 border-2 border-[#1d1b26]',
         destructive:
           'bg-red-500 text-neutral-50 hover:bg-red-500/90 dark:bg-red-900 dark:text-neutral-50 dark:hover:bg-red-900/90',
-        cta: 'bg-accent text-neutral-50 hover:bg-accent/90 dark:bg-neutral-50 dark:text-accent dark:hover:bg-neutral-50/90',
+        cta: 'bg-[#3FB8C2] text-[#1d1b26] border-2 border-[#1d1b26] shadow-[3px_3px_0_#1d1b26] font-display font-bold hover:bg-[#6fd0d7] hover:text-[#1d1b26]',
         outline:
-          'border border-neutral-200 hover:bg-neutral-100 hover:text-neutral-900 dark:border-neutral-800 dark:bg-neutral-950 dark:hover:bg-neutral-800 dark:hover:text-neutral-50',
+          'border-2 border-[#1d1b26] bg-[#FFF8EC] text-[#1d1b26] hover:bg-[#F6CFA0] hover:text-[#1d1b26]',
         secondary:
           'bg-neutral-100 text-neutral-900 hover:bg-neutral-100/80 dark:bg-neutral-800 dark:text-neutral-50 dark:hover:bg-neutral-800/80',
         ghost: 'hover:bg-neutral-100 hover:text-neutral-900 dark:hover:bg-neutral-800 dark:hover:text-neutral-50',

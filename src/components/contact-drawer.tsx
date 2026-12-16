@@ -8,7 +8,7 @@ import { Button } from '@/components/ui/button';
 import { CONSTANTS } from '../../constants';
 
 type ContactDrawerProps = {
-  trigger: React.ReactElement<{ onClick?: React.MouseEventHandler }>;
+  trigger: React.ReactNode;
 };
 
 export function ContactDrawer({ trigger }: ContactDrawerProps) {
@@ -102,16 +102,11 @@ export function ContactDrawer({ trigger }: ContactDrawerProps) {
     }
   }
 
-  const triggerElement = React.cloneElement(trigger, {
-    onClick: (event: React.MouseEvent) => {
-      trigger.props.onClick?.(event);
-      handleOpen();
-    },
-  });
-
   return (
     <>
-      {triggerElement}
+      <span className='contents' onClick={handleOpen}>
+        {trigger}
+      </span>
 
       {open ? (
         <div
