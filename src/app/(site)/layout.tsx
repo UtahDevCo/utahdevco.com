@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/next';
 import clsx from 'clsx';
 import type { Metadata } from 'next';
 import { Inter, Outfit } from 'next/font/google';
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
       </head>
       <body className='font-sans bg-[#FBF1DE] text-[#1d1b26] flex flex-col items-center overflow-x-hidden antialiased'>
         {children}
+        <Analytics />
       </body>
     </html>
   );
